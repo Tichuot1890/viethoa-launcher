@@ -204,8 +204,8 @@
       "updated": "17/12/2026",
       "added": "2026-12-17",
       "gameVersion": "PCSE00249 (US)",
-      "description": "Bản Việt hóa PS Vita (rePatch). Title ID: PCSE00249.",
-      "howToPlay": "Cắm Vita qua USB (VitaShell → SELECT → USB), chọn ổ rồi bấm CHÉP VÀO VITA. Máy cần có plugin rePatch.",
+      "description": "Hotline Miami là tựa game hành động góc nhìn từ trên xuống, lấy bối cảnh thành phố Miami năm 1989. Người chơi vào vai một nhân vật bí ẩn liên tục nhận được những cuộc điện thoại với các nhiệm vụ kỳ lạ, từng bước bị cuốn vào một câu chuyện đầy âm mưu và những bí mật đen tối.\n\nVới đồ họa pixel mang đậm phong cách retro, sắc màu neon rực rỡ và nhạc điện tử Synthwave đặc trưng, Hotline Miami tạo nên một trải nghiệm khác biệt, kịch tính và đầy ám ảnh.",
+      "howToPlay": "Game sở hữu lối chơi hành động kết hợp chiến thuật với nhịp độ nhanh, đòi hỏi khả năng quan sát, phản xạ và tính toán chính xác. Mỗi màn chơi là một thử thách riêng, với hệ thống mặt nạ mang đến những khả năng đặc biệt, cơ chế chơi lại nhanh và hệ thống chấm điểm dựa trên thành tích.\n\nĐằng sau mỗi chiếc mặt nạ là một bí mật, đằng sau mỗi cuộc điện thoại là một câu chuyện chưa được giải đáp.\n\nLưu ý: Game được ESRB xếp hạng M (17+) do nội dung bạo lực mạnh.",
       "credits": [
         {
           "role": "Dịch & kỹ thuật",
@@ -219,7 +219,8 @@
       "patch": {
         "type": "vita",
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-hotline-miami-2-v1.0-psv-hotline-miami-2.zip"
-      }
+      },
+      "changelog": []
     },
     {
       "id": "psv-pcse00402",
@@ -431,5 +432,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-17T13:11:40.114Z"
+  "publishedAt": "2026-12-17T13:21:32.564Z"
 }
