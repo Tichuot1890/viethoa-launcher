@@ -384,7 +384,37 @@
         "type": "vita",
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcsa00147-v1.0-psv-pcsa00147.zip"
       }
+    },
+    {
+      "id": "psv-pcsa00029",
+      "name": "uncharted golden abyss",
+      "subtitle": "PS Vita (rePatch)",
+      "platform": "PSV",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcsa00029.webp",
+      "version": "1.0",
+      "progress": 100,
+      "status": "Hoàn thành",
+      "engine": "PS Vita rePatch",
+      "updated": "17/12/2026",
+      "added": "2026-12-17",
+      "gameVersion": "PCSA00029 (US)",
+      "description": "Bản Việt hóa PS Vita (rePatch). Title ID: PCSA00029.",
+      "howToPlay": "Cắm Vita qua USB (VitaShell → SELECT → USB), chọn ổ rồi bấm CHÉP VÀO VITA. Máy cần có plugin rePatch.",
+      "credits": [
+        {
+          "role": "Dịch & kỹ thuật",
+          "names": "chuotiron Việt Hóa"
+        }
+      ],
+      "shots": [],
+      "vita": {
+        "titleId": "PCSA00029"
+      },
+      "patch": {
+        "type": "vita",
+        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcsa00029-v1.0-psv-pcsa00029.zip"
+      }
     }
   ],
-  "publishedAt": "2026-12-17T08:59:04.665Z"
+  "publishedAt": "2026-12-17T09:33:34.093Z"
 }
