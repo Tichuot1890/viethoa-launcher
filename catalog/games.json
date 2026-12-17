@@ -324,7 +324,37 @@
         },
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/fat-princess-fistful-of-cake-v1.0-fat-princess-fistful-of-cake.zip"
       }
+    },
+    {
+      "id": "psv-pcsa00150",
+      "name": "No heroes allow",
+      "subtitle": "PS Vita (rePatch)",
+      "platform": "PSV",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcsa00150.png",
+      "version": "1.0",
+      "progress": 100,
+      "status": "Hoàn thành",
+      "engine": "PS Vita rePatch",
+      "updated": "17/12/2026",
+      "added": "2026-12-17",
+      "gameVersion": "PCSA00150 (US)",
+      "description": "Bản Việt hóa PS Vita (rePatch). Title ID: PCSA00150.",
+      "howToPlay": "Cắm Vita qua USB (VitaShell → SELECT → USB), chọn ổ rồi bấm CHÉP VÀO VITA. Máy cần có plugin rePatch.",
+      "credits": [
+        {
+          "role": "Dịch & kỹ thuật",
+          "names": "chuotiron Việt Hóa"
+        }
+      ],
+      "shots": [],
+      "vita": {
+        "titleId": "PCSA00150"
+      },
+      "patch": {
+        "type": "vita",
+        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcsa00150-v1.0-psv-pcsa00150.zip"
+      }
     }
   ],
-  "publishedAt": "2026-12-17T08:29:56.200Z"
+  "publishedAt": "2026-12-17T08:52:06.067Z"
 }
