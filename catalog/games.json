@@ -414,7 +414,37 @@
         "type": "vita",
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcsa00029-v1.0-psv-pcsa00029.zip"
       }
+    },
+    {
+      "id": "psv-pcsa00011",
+      "name": "Gravity Rush",
+      "subtitle": "PS Vita (rePatch)",
+      "platform": "PSV",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcsa00011.png",
+      "version": "1.0",
+      "progress": 100,
+      "status": "Hoàn thành",
+      "engine": "PS Vita rePatch",
+      "updated": "17/12/2026",
+      "added": "2026-12-17",
+      "gameVersion": "PCSA00011 (US)",
+      "description": "Bản Việt hóa PS Vita (rePatch). Title ID: PCSA00011.",
+      "howToPlay": "Cắm Vita qua USB (VitaShell → SELECT → USB), chọn ổ rồi bấm CHÉP VÀO VITA. Máy cần có plugin rePatch.",
+      "credits": [
+        {
+          "role": "Dịch & kỹ thuật",
+          "names": "chuotiron Việt Hóa"
+        }
+      ],
+      "shots": [],
+      "vita": {
+        "titleId": "PCSA00011"
+      },
+      "patch": {
+        "type": "vita",
+        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcsa00011-v1.0-psv-pcsa00011.zip"
+      }
     }
   ],
-  "publishedAt": "2026-12-17T09:33:34.093Z"
+  "publishedAt": "2026-12-17T10:12:55.811Z"
 }
