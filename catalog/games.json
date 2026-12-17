@@ -330,8 +330,8 @@
       "updated": "17/12/2026",
       "added": "2026-12-17",
       "gameVersion": "PCSA00147 (US)",
-      "description": "Bản Việt hóa PS Vita (rePatch). Title ID: PCSA00147.",
-      "howToPlay": "Cắm Vita qua USB (VitaShell → SELECT → USB), chọn ổ rồi bấm CHÉP VÀO VITA. Máy cần có plugin rePatch.",
+      "description": "Freedom Wars – Một triệu năm để đổi lấy tự do\n\nFreedom Wars là tựa game nhập vai hành động lấy bối cảnh tương lai hậu tận thế, nơi tài nguyên cạn kiệt và nhân loại phải sinh sống trong những thành phố nhà tù mang tên Panopticon. Người chơi vào vai một tù nhân mang bản án một triệu năm, phải thực hiện các nhiệm vụ nguy hiểm để giảm án và giành lại quyền tự do.\n\nVới phong cách anime khoa học viễn tưởng, thế giới đầy bí ẩn và cốt truyện xoay quanh quyền tự do của con người, Freedom Wars là một trong những tựa game mang dấu ấn riêng trên PS Vita.",
+      "howToPlay": "Game kết hợp hành động góc nhìn thứ ba với yếu tố nhập vai và phối hợp đồng đội. Người chơi có thể tùy chỉnh nhân vật, nâng cấp trang bị, giải cứu công dân và đối đầu với những cỗ máy khổng lồ mang tên Abductor. Điểm nổi bật là hệ thống Thorn độc đáo, cho phép di chuyển linh hoạt trong môi trường và hỗ trợ đồng đội.\n\nSinh ra đã mang tội, tồn tại đã là một bản án. Tự do không được ban phát, mà phải tự mình giành lấy!",
       "credits": [
         {
           "role": "Dịch & kỹ thuật",
@@ -345,7 +345,8 @@
       "patch": {
         "type": "vita",
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcsa00147-v1.0-psv-pcsa00147.zip"
-      }
+      },
+      "changelog": []
     },
     {
       "id": "psv-pcsa00029",
@@ -427,11 +428,12 @@
       "accountHolder": "TRUONG THANH TU",
       "amountHint": "Donate",
       "note": "Donate",
+      "qrContent": "Donate",
       "contact": ""
     },
     "vita": {
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-17T13:23:10.938Z"
+  "publishedAt": "2026-12-17T13:47:09.522Z"
 }
