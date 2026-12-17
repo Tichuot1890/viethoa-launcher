@@ -230,7 +230,37 @@
         "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/shots/psv-hotline-miami/4.jpg",
         "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/shots/psv-hotline-miami/5.jpg"
       ]
+    },
+    {
+      "id": "psv-hotline-miami-2",
+      "name": "Hotline Miami",
+      "subtitle": "PS Vita (rePatch)",
+      "platform": "PSV",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-hotline-miami-2.webp",
+      "version": "1.0",
+      "progress": 100,
+      "status": "Hoàn thành",
+      "engine": "PS Vita rePatch",
+      "updated": "17/12/2026",
+      "added": "2026-12-17",
+      "gameVersion": "PCSE00249 (US)",
+      "description": "Bản Việt hóa PS Vita (rePatch). Title ID: PCSE00249.",
+      "howToPlay": "Cắm Vita qua USB (VitaShell → SELECT → USB), chọn ổ rồi bấm CHÉP VÀO VITA. Máy cần có plugin rePatch.",
+      "credits": [
+        {
+          "role": "Dịch & kỹ thuật",
+          "names": "chuotiron Việt Hóa"
+        }
+      ],
+      "shots": [],
+      "vita": {
+        "titleId": "PCSE00249"
+      },
+      "patch": {
+        "type": "vita",
+        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-hotline-miami-2-v1.0-psv-hotline-miami-2.zip"
+      }
     }
   ],
-  "publishedAt": "2026-12-17T07:20:08.945Z"
+  "publishedAt": "2026-12-17T07:26:54.864Z"
 }
