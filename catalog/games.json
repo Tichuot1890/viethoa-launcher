@@ -1,0 +1,236 @@
+{
+  "games": [
+    {
+      "id": "kingdom-two-crowns",
+      "name": "Kingdom Two Crowns",
+      "subtitle": "Chiến thuật - Xây dựng vương quốc",
+      "platform": "PC",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/kingdom-two-crowns.svg",
+      "version": "1.4",
+      "progress": 100,
+      "status": "Hoàn thành",
+      "engine": "Unity",
+      "size": "0,3 MB",
+      "updated": "11/12/2026",
+      "gameVersion": "Steam 2.4.6",
+      "description": "Dịch toàn bộ 733 dòng chữ của game sang tiếng Việt có dấu: menu, hướng dẫn, thành tựu, Đảo Thử thách, nhiệm vụ Call of Olympus và Pharaoh Lands.\nThay font chữ bằng Be Vietnam Pro (đậm, rõ, dấu chuẩn).\nThông tin dịch giả hiển thị ở menu chính, bấm vào sẽ mở Discord.",
+      "howToPlay": "Bấm CÀI ĐẶT VIỆT HÓA, trình cài của bản Việt hóa sẽ mở ra và tự tìm thư mục game. Bấm \"CÀI VIỆT HÓA\" trong trình cài.\nMở game: game tự chuyển sang Tiếng Việt. Nếu chưa, vào Options → Language → Tiếng Việt.\nKhi Steam cập nhật game, hãy cài lại Việt hóa.",
+      "changelog": [
+        "1.4 - Hỗ trợ bản game 2.4.6"
+      ],
+      "credits": [
+        {
+          "role": "Dịch & kỹ thuật",
+          "names": "chuotiron"
+        },
+        {
+          "role": "Font",
+          "names": "Be Vietnam Pro (SIL OFL 1.1)"
+        }
+      ],
+      "patch": {
+        "type": "installer",
+        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/kingdom-two-crowns-v1.4-kingdom-two-crowns.zip"
+      },
+      "added": "2026-12-11",
+      "shots": [
+        "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/shots/kingdom-two-crowns/1.jpg",
+        "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/shots/kingdom-two-crowns/2.jpg",
+        "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/shots/kingdom-two-crowns/3.jpg",
+        "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/shots/kingdom-two-crowns/4.jpg",
+        "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/shots/kingdom-two-crowns/5.jpg"
+      ]
+    },
+    {
+      "id": "patapon",
+      "name": "Patapon",
+      "subtitle": "Nhịp điệu - Chiến thuật",
+      "platform": "PSP",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/patapon.svg",
+      "version": "1.0",
+      "progress": 100,
+      "status": "Hoàn thành",
+      "engine": "PSP ISO",
+      "size": "5,8 MB",
+      "updated": "26/11/2026",
+      "gameVersion": "USA (UCUS-98711)",
+      "description": "Toàn bộ hội thoại, menu, vật phẩm, nhiệm vụ, thông báo lưu game.\nFont chữ có đầy đủ dấu tiếng Việt.\nMàn hình tiêu đề, trang khế ước, 25 trang Mẹo, bảng chỉ số đội quân.\nGiữ nguyên tiếng Anh: MISSION COMPLETE, FEVER, COMBO, video mở đầu, danh sách tác giả.",
+      "howToPlay": "Chơi bằng giả lập PPSSPP (máy tính, điện thoại) hoặc máy PSP đã cài CFW.\nChép file \"Patapon (USA) [VN].iso\" vào máy và mở như game bình thường.",
+      "changelog": [
+        "1.0 - Phát hành"
+      ],
+      "credits": [
+        {
+          "role": "Dịch & kỹ thuật",
+          "names": "chuotiron"
+        }
+      ],
+      "patch": {
+        "type": "xdelta",
+        "file": "Patapon_VietHoa.xdelta",
+        "output": "Patapon (USA) [VN].iso",
+        "source": {
+          "hint": "Patapon (USA).iso",
+          "ext": [
+            "iso"
+          ],
+          "size": 341016576,
+          "md5": "ec744df36a51de776962e97df8135d7c"
+        },
+        "outputMd5": "f4c00d397dd31349b0eeced423071cd0",
+        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/patapon-v1.0-patapon.zip"
+      },
+      "added": "2026-11-26",
+      "shots": [
+        "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/shots/patapon/1.jpg",
+        "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/shots/patapon/2.jpg",
+        "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/shots/patapon/3.jpg",
+        "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/shots/patapon/4.jpg",
+        "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/shots/patapon/5.jpg"
+      ]
+    },
+    {
+      "id": "jackie-chan-stuntmaster",
+      "name": "Jackie Chan Stuntmaster",
+      "subtitle": "Hành động - Đi cảnh",
+      "platform": "PS1",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/jackie-chan.png",
+      "version": "1.5",
+      "progress": 100,
+      "status": "Hoàn thành",
+      "engine": "PS1 BIN/CUE",
+      "size": "0,7 MB",
+      "updated": "10/12/2026",
+      "gameVersion": "USA (SLUS-00684)",
+      "description": "Việt hóa có dấu toàn bộ chữ trong game: menu, tùy chọn, thông báo thẻ nhớ, mẹo chơi khi tải màn, HUD, tên màn, bộ đếm combo.\nFont chữ của game được vẽ thêm chữ tiếng Việt có dấu.\nLogo dịch giả + mã QR Discord ở màn hình tiêu đề.",
+      "howToPlay": "Máy tính: mở file .cue bằng DuckStation / ePSXe / RetroArch, chọn CHƠI MỚI.\nPS Vita (RetroArch): chép CẢ file .bin và .cue vào cùng thư mục, dùng core PCSX ReARMed và mở file .cue.\nPSP: dùng PSX2PSP hoặc pop-fe chuyển file .cue thành EBOOT.PBP. Nên để tốc độ đọc đĩa ở chế độ FAST.\nĐừng dùng savestate của bản gốc hoặc bản khác.",
+      "changelog": [
+        "1.5 - Thêm bản cho PSP (bỏ qua video để không bị treo)"
+      ],
+      "credits": [
+        {
+          "role": "Dịch & kỹ thuật",
+          "names": "chuotiron"
+        }
+      ],
+      "patch": {
+        "type": "ppf",
+        "cue": true,
+        "source": {
+          "hint": "Jackie Chan Stuntmaster (USA).bin",
+          "ext": [
+            "bin"
+          ],
+          "size": 627972240,
+          "sha1": "AFA11E3B087BCA1C7E64FDC49C9C4AF05C136E39"
+        },
+        "choices": [
+          {
+            "id": "dokho",
+            "label": "Độ khó",
+            "options": [
+              {
+                "value": "DeChoi",
+                "label": "Dễ chơi",
+                "desc": "60.000 máu, 50 mạng, hộp máu hồi nhiều hơn"
+              },
+              {
+                "value": "Goc",
+                "label": "Gốc",
+                "desc": "Độ khó y như game gốc"
+              }
+            ]
+          },
+          {
+            "id": "may",
+            "label": "Máy chơi",
+            "options": [
+              {
+                "value": "PC",
+                "label": "Máy tính / Vita / điện thoại",
+                "desc": "Giữ nguyên video cắt cảnh"
+              },
+              {
+                "value": "PSP",
+                "label": "PSP thật / Vita POPS",
+                "desc": "Bỏ qua video để không bị treo"
+              }
+            ]
+          }
+        ],
+        "variants": {
+          "DeChoi_PC": {
+            "file": "JackieChan_VietHoa_DeChoi_PC.ppf",
+            "output": "Jackie Chan Stuntmaster (Viet Hoa).bin",
+            "outputSha1": "333A8901F9BD76D36479953C336ED7BBB408E880"
+          },
+          "Goc_PC": {
+            "file": "JackieChan_VietHoa_Goc_PC.ppf",
+            "output": "Jackie Chan Stuntmaster (Viet Hoa - Goc).bin",
+            "outputSha1": "7E7EA5BC68E69E9103FAD860726B63D756143C3F"
+          },
+          "DeChoi_PSP": {
+            "file": "JackieChan_VietHoa_DeChoi_PSP.ppf",
+            "output": "Jackie Chan Stuntmaster (Viet Hoa PSP).bin",
+            "outputSha1": "CBBDEE5D1335ECD56A3C8389F05C959E101A7DBC"
+          },
+          "Goc_PSP": {
+            "file": "JackieChan_VietHoa_Goc_PSP.ppf",
+            "output": "Jackie Chan Stuntmaster (Viet Hoa PSP - Goc).bin",
+            "outputSha1": "8349AF8F83C326A52A90AF5A7CB5C15DB9CA5EC3"
+          }
+        },
+        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/jackie-chan-stuntmaster-v1.5-jackie-chan.zip"
+      },
+      "added": "2026-12-10",
+      "shots": [
+        "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/shots/jackie-chan-stuntmaster/1.jpg",
+        "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/shots/jackie-chan-stuntmaster/2.jpg",
+        "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/shots/jackie-chan-stuntmaster/3.jpg",
+        "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/shots/jackie-chan-stuntmaster/4.jpg",
+        "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/shots/jackie-chan-stuntmaster/5.jpg"
+      ]
+    },
+    {
+      "id": "psv-hotline-miami",
+      "name": "Hotline Miami",
+      "subtitle": "Hành động - Góc nhìn trên xuống",
+      "platform": "PSV",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-hotline-miami.svg",
+      "version": "1.2",
+      "progress": 100,
+      "status": "Hoàn thành",
+      "engine": "PS Vita rePatch",
+      "size": "1,8 MB",
+      "updated": "14/12/2026",
+      "added": "2026-12-14",
+      "gameVersion": "PCSE00249 (US)",
+      "description": "Bản Việt hóa Hotline Miami cho PS Vita (rePatch). Việt hóa font chữ và lời thoại trong game.",
+      "howToPlay": "Cách USB (khuyên dùng): cắm cáp USB nối Vita với máy, mở VitaShell bấm SELECT để chuyển sang chế độ USB — Vita hiện thành ổ đĩa trên máy. Trong launcher chọn ổ đó rồi bấm CHÉP VÀO VITA (USB). Chép xong, trong VitaShell bấm Circle thoát USB, rút cáp, mở game là có tiếng Việt. Cách FTP chỉ nên dùng cho PS TV (không có USB). Máy cần đã cài sẵn plugin rePatch.",
+      "changelog": [
+        "1.2 - Bản mới nhất"
+      ],
+      "credits": [
+        {
+          "role": "Dịch & kỹ thuật",
+          "names": "chuotiron"
+        }
+      ],
+      "vita": {
+        "titleId": "PCSE00249"
+      },
+      "patch": {
+        "type": "vita",
+        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-hotline-miami-v1.2-psv-hotline-miami.zip"
+      },
+      "shots": [
+        "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/shots/psv-hotline-miami/1.jpg",
+        "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/shots/psv-hotline-miami/2.jpg",
+        "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/shots/psv-hotline-miami/3.jpg",
+        "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/shots/psv-hotline-miami/4.jpg",
+        "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/shots/psv-hotline-miami/5.jpg"
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-17T07:20:08.945Z"
+}
