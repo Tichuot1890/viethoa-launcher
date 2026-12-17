@@ -235,7 +235,7 @@
       "updated": "17/12/2026",
       "added": "2026-12-17",
       "gameVersion": "PCSE00402 (US)",
-      "description": "Bản Việt hóa PS Vita (rePatch). Title ID: PCSE00402.",
+      "description": "Hotline Miami 2: Wrong Number – Vòng xoáy của quá khứ\n\nHotline Miami 2: Wrong Number là phần tiếp theo và cũng là chương kết của dòng game Hotline Miami. Trò chơi mở rộng câu chuyện qua góc nhìn của nhiều nhân vật khác nhau, đan xen giữa quá khứ và hiện tại, từng bước hé lộ những bí mật còn bỏ ngỏ từ phần đầu.\n\nVẫn giữ phong cách đồ họa pixel retro, sắc màu neon đặc trưng và âm nhạc Synthwave, phần hai mang đến một câu chuyện phức tạp, u tối và giàu chiều sâu tâm lý hơn.",
       "howToPlay": "Cắm Vita qua USB (VitaShell → SELECT → USB), chọn ổ rồi bấm CHÉP VÀO VITA. Máy cần có plugin rePatch.",
       "credits": [
         {
@@ -250,7 +250,12 @@
       "patch": {
         "type": "vita",
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcse00402-v1.0-psv-pcse00402.zip"
-      }
+      },
+      "changelog": [
+        "Game tiếp tục sử dụng góc nhìn từ trên xuống với lối chơi hành động nhịp độ nhanh, đòi hỏi khả năng quan sát, phản xạ và tư duy chiến thuật. Mỗi nhân vật sở hữu khả năng và phong cách chơi riêng biệt. Các màn chơi được mở rộng về quy mô, độ phức tạp và thử thách so với phần đầu.",
+        "Khi quá khứ và hiện tại giao thoa, ranh giới giữa sự thật và ảo giác dần biến mất. Liệu mọi chuyện có thực sự kết thúc sau cuộc gọi cuối cùng?",
+        "Lưu ý: Game được ESRB xếp hạng M (17+) do nội dung bạo lực mạnh và chủ đề trưởng thành."
+      ]
     },
     {
       "id": "fat-princess-fistful-of-cake",
@@ -432,5 +437,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-17T13:21:32.564Z"
+  "publishedAt": "2026-12-17T13:22:47.715Z"
 }
