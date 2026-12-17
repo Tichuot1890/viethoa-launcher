@@ -429,8 +429,8 @@
       "updated": "17/12/2026",
       "added": "2026-12-17",
       "gameVersion": "PCSA00152 (US)",
-      "description": "Bản Việt hóa PS Vita (rePatch). Title ID: PCSA00152.",
-      "howToPlay": "Cắm Vita qua USB (VitaShell → SELECT → USB), chọn ổ rồi bấm CHÉP VÀO VITA. Máy cần có plugin rePatch.",
+      "description": "Soul Sacrifice Delta – Cái giá của sức mạnh\n\nSoul Sacrifice Delta là tựa game nhập vai hành động mang phong cách giả tưởng đen tối trên PS Vita, đồng thời là phiên bản mở rộng và hoàn thiện của Soul Sacrifice. Người chơi vào vai một tù nhân tình cờ tìm thấy cuốn sách sống mang tên Librom, từ đó bước vào những ký ức của các pháp sư và khám phá bí mật về thế giới phép thuật.\n\nVới cốt truyện sâu sắc, thế giới huyền bí, hệ thống quái vật lấy cảm hứng từ những câu chuyện cổ tích đen tối và âm nhạc đầy cảm xúc, trò chơi đặt ra những câu hỏi về sức mạnh, lòng nhân từ và sự đánh đổi.",
+      "howToPlay": "Game kết hợp hành động góc nhìn thứ ba với hệ thống phép thuật đa dạng, phát triển nhân vật và phối hợp đồng đội. Người chơi có thể lựa chọn gia nhập một trong ba thế lực Avalon, Sanctuary và Grim, mỗi thế lực mang một triết lý và hướng phát triển riêng. Phiên bản Delta bổ sung nhiều quái vật, phép thuật, nhiệm vụ và nội dung cốt truyện mới.\n\nMọi sức mạnh đều có cái giá của nó. Giữa cứu rỗi, hy sinh và định mệnh, lựa chọn của bạn sẽ viết nên câu chuyện của chính mình.",
       "credits": [
         {
           "role": "Dịch & kỹ thuật",
@@ -443,8 +443,19 @@
       },
       "patch": {
         "type": "vita",
+        "build": {
+          "kind": "append",
+          "source": "resource/data/pack/mount/retail/archive.pk",
+          "sourceSize": 1673364776,
+          "append": "patch.bin",
+          "output": "resource/data/pack/mount/retail/archive.pk",
+          "extra": [
+            "archive.pkh"
+          ]
+        },
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcsa00152-v1.0-psv-pcsa00152.zip"
-      }
+      },
+      "changelog": []
     }
   ],
   "settings": {
@@ -465,5 +476,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-17T14:05:07.395Z"
+  "publishedAt": "2026-12-17T14:11:28.067Z"
 }
