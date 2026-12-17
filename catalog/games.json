@@ -388,7 +388,7 @@
       "updated": "17/12/2026",
       "added": "2026-12-17",
       "gameVersion": "PCSA00011 (US)",
-      "description": "Bản Việt hóa PS Vita (rePatch). Title ID: PCSA00011.",
+      "description": "Gravity Rush – Khi trọng lực không còn là giới hạn\n\nGravity Rush là tựa game hành động phiêu lưu độc đáo trên PS Vita, đưa người chơi theo chân Kat – cô gái mất trí nhớ sở hữu khả năng điều khiển trọng lực. Cùng chú mèo bí ẩn Dusty, bạn sẽ khám phá thành phố lơ lửng Hekseville, đối đầu với những sinh vật kỳ lạ và từng bước hé lộ bí mật về thân thế của mình.\n\nVới lối chơi sáng tạo, phong cách đồ họa đậm chất anime, âm nhạc cuốn hút và cốt truyện đầy bí ẩn, Gravity Rush mang đến một chuyến phiêu lưu khó quên.\n\nHãy đảo ngược trọng lực, phá vỡ mọi giới hạn và khám phá thế giới theo cách của riêng bạn!",
       "howToPlay": "Cắm Vita qua USB (VitaShell → SELECT → USB), chọn ổ rồi bấm CHÉP VÀO VITA. Launcher tự lấy file Gravite.psarc gốc từ game của bạn, tạo bản Việt hóa rồi chép vào Vita. Máy cần có plugin rePatch.",
       "credits": [
         {
@@ -409,8 +409,26 @@
           "magic": "PSAR"
         },
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcsa00011-v1.0-psv-pcsa00011.zip"
-      }
+      },
+      "changelog": []
     }
   ],
-  "publishedAt": "2026-12-17T12:10:11.456Z"
+  "settings": {
+    "teamName": "chuotiron Việt Hóa",
+    "tagline": "",
+    "accent": "#2f9bff",
+    "links": [],
+    "donate": {
+      "bankName": "Vietcombank",
+      "accountNumber": "0071005455710",
+      "accountHolder": "TRUONG THANH TU",
+      "amountHint": "Donate",
+      "note": "Donate",
+      "contact": ""
+    },
+    "vita": {
+      "keyMode": "auto"
+    }
+  },
+  "publishedAt": "2026-12-17T12:45:34.171Z"
 }
