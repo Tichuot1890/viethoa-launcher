@@ -5,16 +5,16 @@
       "name": "Kingdom Two Crowns",
       "subtitle": "Chiến thuật - Xây dựng vương quốc",
       "platform": "PC",
-      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/kingdom-two-crowns.svg",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/kingdom-two-crowns.png",
       "version": "1.4",
       "progress": 100,
       "status": "Hoàn thành",
       "engine": "Unity",
       "size": "0,3 MB",
-      "updated": "11/12/2026",
+      "updated": "18/12/2026",
       "gameVersion": "Steam 2.4.6",
-      "description": "Dịch toàn bộ 733 dòng chữ của game sang tiếng Việt có dấu: menu, hướng dẫn, thành tựu, Đảo Thử thách, nhiệm vụ Call of Olympus và Pharaoh Lands.\nThay font chữ bằng Be Vietnam Pro (đậm, rõ, dấu chuẩn).\nThông tin dịch giả hiển thị ở menu chính, bấm vào sẽ mở Discord.",
-      "howToPlay": "Bấm CÀI ĐẶT VIỆT HÓA, trình cài của bản Việt hóa sẽ mở ra và tự tìm thư mục game. Bấm \"CÀI VIỆT HÓA\" trong trình cài.\nMở game: game tự chuyển sang Tiếng Việt. Nếu chưa, vào Options → Language → Tiếng Việt.\nKhi Steam cập nhật game, hãy cài lại Việt hóa.",
+      "description": "Kingdom Two Crowns – Hai vương miện, một vương quốc\n\nKingdom Two Crowns là tựa game chiến thuật kết hợp xây dựng và sinh tồn, sở hữu phong cách đồ họa Pixel Art tuyệt đẹp. Người chơi vào vai một vị quân vương, cưỡi ngựa khám phá những vùng đất bí ẩn, xây dựng vương quốc từ hai bàn tay trắng và bảo vệ thần dân trước thế lực bóng tối mang tên Greed.\n\nVới âm nhạc du dương, khung cảnh thiên nhiên sống động và sự chuyển đổi ngày đêm đầy cuốn hút, trò chơi mang đến trải nghiệm vừa thư giãn, vừa thử thách tư duy quản lý.",
+      "howToPlay": "Người chơi thu thập vàng, chiêu mộ thần dân, phát triển kinh tế, xây dựng công trình phòng thủ và mở rộng lãnh thổ qua nhiều hòn đảo. Game có hệ thống mùa, thú cưỡi đặc biệt và nhiều bí mật chờ khám phá. Bạn có thể chơi một mình hoặc phối hợp cùng bạn bè trong chế độ hai người.\n\nKhởi đầu với một chiếc vương miện, xây dựng bằng trí tuệ và gìn giữ bằng lòng kiên định – hãy tạo nên một vương quốc trường tồn!",
       "changelog": [
         "1.4 - Hỗ trợ bản game 2.4.6"
       ],
@@ -511,5 +511,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-18T00:50:54.216Z"
+  "publishedAt": "2026-12-18T01:35:28.828Z"
 }
