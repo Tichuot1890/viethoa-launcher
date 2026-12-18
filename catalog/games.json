@@ -541,7 +541,7 @@
       "updated": "18/12/2026",
       "added": "2026-12-18",
       "gameVersion": "",
-      "description": "",
+      "description": "Fat Princess: Fistful of Cake – Cuộc chiến vương quốc bánh ngọt\n\nFat Princess: Fistful of Cake là tựa game hành động kết hợp chiến thuật đồng đội trên PSP, lấy bối cảnh hai vương quốc Đỏ và Xanh đang tranh giành và giải cứu công chúa của mình. Với đồ họa hoạt hình ngộ nghĩnh, phong cách trung cổ hài hước và lối chơi đầy sáng tạo, trò chơi mang đến những màn tranh tài sôi động và thú vị.",
       "credits": [
         {
           "role": "Dịch & kỹ thuật",
@@ -560,7 +560,9 @@
           ]
         },
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/fat-princess-fistful-of-cake-2-v1.0-fat-princess-fistful-of-cake-2.zip"
-      }
+      },
+      "howToPlay": "Người chơi có thể chuyển đổi giữa năm lớp nhân vật gồm chiến binh, cung thủ, pháp sư, tu sĩ và công nhân. Mỗi lớp sở hữu kỹ năng và nhiệm vụ riêng, từ thu thập tài nguyên, nâng cấp công trình đến hỗ trợ đồng đội và giải cứu công chúa. Game còn cung cấp nhiều bản đồ, chế độ chơi và chiến dịch dành cho người chơi đơn.\n\nHai vương quốc, hai nàng công chúa và những chiếc bánh ngọt – một cuộc tranh tài đầy bất ngờ, nơi tinh thần đồng đội quyết định chiến thắng!",
+      "changelog": []
     }
   ],
   "settings": {
@@ -581,5 +583,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-18T02:27:56.872Z"
+  "publishedAt": "2026-12-18T02:29:56.383Z"
 }
