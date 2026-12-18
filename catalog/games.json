@@ -491,6 +491,42 @@
       },
       "howToPlay": "Người chơi khám phá các bản đồ được tạo ngẫu nhiên, thu thập vật phẩm, đối đầu với những tên trùm và nâng cấp trang bị tại lò rèn. Hệ thống khảm cổ ngữ, phát triển kỹ năng và hơn 50 loại vũ khí trong game cho phép xây dựng nhiều phong cách chơi khác nhau. Trò chơi hỗ trợ chơi đơn hoặc phối hợp cùng bạn bè tối đa 4 người. \nSteam Store+1\n\n\nTừ những trang bị tầm thường đến thần khí huyền thoại – hãy rèn nên sức mạnh và viết nên huyền thoại của riêng mình!",
       "changelog": []
+    },
+    {
+      "id": "bannerlings",
+      "name": "Bannerlings",
+      "subtitle": "Chiến thuật - Roguelite",
+      "platform": "PC",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/bannerlings.png",
+      "version": "1.0",
+      "progress": 100,
+      "status": "Hoàn thành",
+      "engine": "Godot",
+      "updated": "18/12/2026",
+      "added": "2026-12-18",
+      "gameVersion": "Steam",
+      "description": "Bannerlings – Dưới ngọn cờ vinh quang\n\nBannerlings là tựa game chiến thuật giả tưởng kết hợp Roguelite và Auto Battler, sở hữu đồ họa Pixel Art mang đậm phong cách trung cổ. Trò chơi tập trung vào xây dựng đội hình, phát triển các đơn vị và khám phá những khả năng kết hợp độc đáo. Với các sự kiện ngẫu nhiên và hệ thống nâng cấp phong phú, mỗi hành trình đều mang đến những thử thách mới.",
+      "howToPlay": "Người chơi chiêu mộ các đơn vị, sắp xếp đội hình và hợp nhất những nhân vật cùng loại để mở khóa các cấp tiến hóa mạnh hơn. Hệ thống hơn 100 huy hiệu giúp bổ sung chỉ số, kỹ năng và hiệu ứng cộng hưởng. Các trận đấu diễn ra tự động, đề cao khả năng quản lý tài nguyên và tư duy chiến thuật thay vì thao tác liên tục. \n\nMỗi lá cờ mang một lý tưởng, mỗi lựa chọn mở ra một hành trình – trí tuệ chính là chìa khóa dẫn đến vinh quang!",
+      "credits": [
+        {
+          "role": "Dịch & kỹ thuật",
+          "names": "chuotiron Việt Hóa"
+        }
+      ],
+      "shots": [],
+      "patch": {
+        "type": "files",
+        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/bannerlings-v1.0-bannerlings.zip"
+      },
+      "detect": {
+        "files": [
+          "Bannerlings.pck"
+        ],
+        "folderNames": [
+          "Bannerlings"
+        ]
+      },
+      "changelog": []
     }
   ],
   "settings": {
@@ -511,5 +547,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-18T01:35:28.828Z"
+  "publishedAt": "2026-12-18T01:55:08.575Z"
 }
