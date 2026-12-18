@@ -254,40 +254,6 @@
       "changelog": []
     },
     {
-      "id": "fat-princess-fistful-of-cake",
-      "name": "Fat Princess Fistful Of Cake",
-      "subtitle": "",
-      "platform": "PSP",
-      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/fat-princess-fistful-of-cake.svg",
-      "version": "1.0",
-      "progress": 100,
-      "status": "Hoàn thành",
-      "engine": "",
-      "updated": "17/12/2026",
-      "added": "2026-12-17",
-      "gameVersion": "",
-      "description": "",
-      "credits": [
-        {
-          "role": "Dịch & kỹ thuật",
-          "names": "chuotiron Việt Hóa"
-        }
-      ],
-      "shots": [],
-      "patch": {
-        "type": "xdelta",
-        "file": "FatPrincess_VietHoa_CoDau.xdelta",
-        "output": "Fat Princess Fistful Of Cake - Viet Hoa",
-        "source": {
-          "hint": "Fat Princess Fistful Of Cake",
-          "ext": [
-            "iso"
-          ]
-        },
-        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/fat-princess-fistful-of-cake-v1.0-fat-princess-fistful-of-cake.zip"
-      }
-    },
-    {
       "id": "psv-pcsa00150",
       "name": "No heroes allow",
       "subtitle": "PS Vita (rePatch)",
@@ -589,5 +555,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-18T02:42:10.763Z"
+  "publishedAt": "2026-12-18T02:50:53.500Z"
 }
