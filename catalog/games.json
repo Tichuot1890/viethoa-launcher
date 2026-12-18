@@ -470,7 +470,7 @@
       "updated": "18/12/2026",
       "added": "2026-12-18",
       "gameVersion": "",
-      "description": "",
+      "description": "Gearsmith – Kiến tạo sức mạnh từ lò rèn\n\nGearsmith là tựa game nhập vai hành động Roguelite với đồ họa Pixel Art cổ điển, đưa người chơi vào thế giới giả tưởng đầy bí ẩn, nơi những hầm ngục, khu rừng và vùng đất hoang chứa đựng vô số thử thách. Điểm nổi bật của game là hệ thống rèn, chế tạo và nâng cấp trang bị đa dạng, mang đến những trải nghiệm mới mẻ qua mỗi chuyến phiêu lưu.",
       "credits": [
         {
           "role": "Dịch & kỹ thuật",
@@ -488,7 +488,9 @@
         "files": [
           "GEARSMITH.pck"
         ]
-      }
+      },
+      "howToPlay": "Người chơi khám phá các bản đồ được tạo ngẫu nhiên, thu thập vật phẩm, đối đầu với những tên trùm và nâng cấp trang bị tại lò rèn. Hệ thống khảm cổ ngữ, phát triển kỹ năng và hơn 50 loại vũ khí trong game cho phép xây dựng nhiều phong cách chơi khác nhau. Trò chơi hỗ trợ chơi đơn hoặc phối hợp cùng bạn bè tối đa 4 người. \nSteam Store+1\n\n\nTừ những trang bị tầm thường đến thần khí huyền thoại – hãy rèn nên sức mạnh và viết nên huyền thoại của riêng mình!",
+      "changelog": []
     }
   ],
   "settings": {
@@ -509,5 +511,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-18T00:49:09.135Z"
+  "publishedAt": "2026-12-18T00:50:54.216Z"
 }
