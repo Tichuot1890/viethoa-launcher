@@ -535,6 +535,40 @@
       },
       "howToPlay": "Người chơi có thể chuyển đổi giữa năm lớp nhân vật gồm chiến binh, cung thủ, pháp sư, tu sĩ và công nhân. Mỗi lớp sở hữu kỹ năng và nhiệm vụ riêng, từ thu thập tài nguyên, nâng cấp công trình đến hỗ trợ đồng đội và giải cứu công chúa. Game còn cung cấp nhiều bản đồ, chế độ chơi và chiến dịch dành cho người chơi đơn.\n\nHai vương quốc, hai nàng công chúa và những chiếc bánh ngọt – một cuộc tranh tài đầy bất ngờ, nơi tinh thần đồng đội quyết định chiến thắng!",
       "changelog": []
+    },
+    {
+      "id": "gladiator",
+      "name": "GLADIATOR",
+      "subtitle": "Nhập vai ",
+      "platform": "PSP",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/gladiator.png",
+      "version": "1.0",
+      "progress": 100,
+      "status": "Hoàn thành",
+      "engine": "",
+      "updated": "18/12/2026",
+      "added": "2026-12-18",
+      "gameVersion": "",
+      "description": "",
+      "credits": [
+        {
+          "role": "Dịch & kỹ thuật",
+          "names": "chuotiron Việt Hóa"
+        }
+      ],
+      "shots": [],
+      "patch": {
+        "type": "xdelta",
+        "file": "GladiatorBegins_VietHoa_v17.xdelta",
+        "output": "GLADIATOR - VH",
+        "source": {
+          "hint": "",
+          "ext": [
+            "iso"
+          ]
+        },
+        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/gladiator-v1.0-gladiator.zip"
+      }
     }
   ],
   "settings": {
@@ -555,5 +589,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-18T02:50:53.500Z"
+  "publishedAt": "2026-12-18T05:53:53.758Z"
 }
