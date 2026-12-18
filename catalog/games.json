@@ -548,7 +548,13 @@
           "names": "chuotiron Việt Hóa"
         }
       ],
-      "shots": [],
+      "shots": [
+        "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/shots/fat-princess-fistful-of-cake-2/1.jpg",
+        "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/shots/fat-princess-fistful-of-cake-2/2.jpg",
+        "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/shots/fat-princess-fistful-of-cake-2/3.jpg",
+        "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/shots/fat-princess-fistful-of-cake-2/4.jpg",
+        "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/shots/fat-princess-fistful-of-cake-2/5.jpg"
+      ],
       "patch": {
         "type": "xdelta",
         "file": "FatPrincess_VietHoa_CoDau.xdelta",
@@ -583,5 +589,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-18T02:29:56.383Z"
+  "publishedAt": "2026-12-18T02:42:10.763Z"
 }
