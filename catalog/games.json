@@ -456,6 +456,39 @@
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcsa00152-v1.0-psv-pcsa00152.zip"
       },
       "changelog": []
+    },
+    {
+      "id": "gearsmith",
+      "name": "GEARSMITH",
+      "subtitle": "Nhập Vai - Chiến Thuật",
+      "platform": "PC",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/gearsmith.png",
+      "version": "1.0",
+      "progress": 100,
+      "status": "Hoàn thành",
+      "engine": "",
+      "updated": "18/12/2026",
+      "added": "2026-12-18",
+      "gameVersion": "",
+      "description": "",
+      "credits": [
+        {
+          "role": "Dịch & kỹ thuật",
+          "names": "chuotiron Việt Hóa"
+        }
+      ],
+      "shots": [],
+      "patch": {
+        "type": "folderxdelta",
+        "target": "GEARSMITH.pck",
+        "file": "gearsmith.xdelta",
+        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/gearsmith-v1.0-gearsmith.zip"
+      },
+      "detect": {
+        "files": [
+          "GEARSMITH.pck"
+        ]
+      }
     }
   ],
   "settings": {
@@ -476,5 +509,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-17T14:11:28.067Z"
+  "publishedAt": "2026-12-18T00:49:09.135Z"
 }
