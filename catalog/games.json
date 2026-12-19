@@ -287,14 +287,14 @@
     {
       "id": "psv-pcsa00147",
       "name": "FreedomWars",
-      "subtitle": "PS Vita (rePatch)",
+      "subtitle": "Nhập Vai",
       "platform": "PSV",
       "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcsa00147.png",
       "version": "1.0",
       "progress": 100,
       "status": "Hoàn thành",
       "engine": "PS Vita rePatch",
-      "updated": "17/12/2026",
+      "updated": "19/12/2026",
       "added": "2026-12-17",
       "gameVersion": "PCSA00147 (US)",
       "description": "Freedom Wars – Một triệu năm để đổi lấy tự do\n\nFreedom Wars là tựa game nhập vai hành động lấy bối cảnh tương lai hậu tận thế, nơi tài nguyên cạn kiệt và nhân loại phải sinh sống trong những thành phố nhà tù mang tên Panopticon. Người chơi vào vai một tù nhân mang bản án một triệu năm, phải thực hiện các nhiệm vụ nguy hiểm để giảm án và giành lại quyền tự do.\n\nVới phong cách anime khoa học viễn tưởng, thế giới đầy bí ẩn và cốt truyện xoay quanh quyền tự do của con người, Freedom Wars là một trong những tựa game mang dấu ấn riêng trên PS Vita.",
@@ -652,5 +652,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-19T07:10:42.697Z"
+  "publishedAt": "2026-12-19T07:12:20.257Z"
 }
