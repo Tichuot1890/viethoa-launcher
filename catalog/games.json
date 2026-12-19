@@ -105,7 +105,7 @@
     {
       "id": "psv-hotline-miami-2",
       "name": "Hotline Miami",
-      "subtitle": "Nhập Vai - Chặt Chém",
+      "subtitle": "Hành động, Bắn súng, Lén lút",
       "platform": "PSV",
       "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-hotline-miami-2.webp",
       "version": "1.0",
@@ -563,5 +563,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-19T14:45:27.554Z"
+  "publishedAt": "2026-12-19T14:45:42.367Z"
 }
