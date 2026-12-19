@@ -175,37 +175,6 @@
       "changelog": []
     },
     {
-      "id": "psv-pcsa00029",
-      "name": "uncharted golden abyss",
-      "subtitle": "PS Vita (rePatch)",
-      "platform": "PSV",
-      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcsa00029.webp",
-      "version": "1.0",
-      "progress": 100,
-      "status": "Hoàn thành",
-      "engine": "PS Vita rePatch",
-      "updated": "17/12/2026",
-      "added": "2026-12-17",
-      "gameVersion": "PCSA00029 (US)",
-      "description": "UNCHARTED: GOLDEN ABYSS – VIỆT HÓA\n\nUncharted: Golden Abyss là tựa game hành động phiêu lưu độc quyền trên PS Vita, đưa người chơi theo chân Nathan Drake trong hành trình khám phá những tàn tích cổ đại và truy tìm bí mật của một nền văn minh đã mất tại Trung Mỹ.\n\nSở hữu đồ họa ấn tượng, cốt truyện lôi cuốn, những màn hành động kịch tính cùng các câu đố khảo cổ đầy thử thách, trò chơi mang đến trải nghiệm phiêu lưu đậm chất điện ảnh ngay trên hệ máy cầm tay.\n\nVới bản Việt hóa, người chơi có thể dễ dàng hòa mình vào cốt truyện và tận hưởng trọn vẹn chuyến hành trình đầy bí ẩn này.",
-      "howToPlay": "Người chơi điều khiển Nathan Drake dưới góc nhìn thứ ba, kết hợp chiến đấu, leo trèo, vượt chướng ngại vật, khám phá tàn tích và giải đố để tìm kiếm kho báu. Trò chơi tận dụng màn hình cảm ứng và cảm biến chuyển động của PS Vita, mang đến trải nghiệm tương tác độc đáo, hấp dẫn và đậm chất phiêu lưu.",
-      "credits": [
-        {
-          "role": "Dịch & kỹ thuật",
-          "names": "chuotiron Việt Hóa"
-        }
-      ],
-      "shots": [],
-      "vita": {
-        "titleId": "PCSA00029"
-      },
-      "patch": {
-        "type": "vita",
-        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcsa00029-v1.0-psv-pcsa00029.zip"
-      },
-      "changelog": []
-    },
-    {
       "id": "psv-pcsa00011",
       "name": "Gravity Rush",
       "subtitle": "PS Vita (rePatch)",
@@ -604,5 +573,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-19T13:17:00.812Z"
+  "publishedAt": "2026-12-19T13:34:30.071Z"
 }
