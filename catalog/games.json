@@ -175,37 +175,6 @@
       "changelog": []
     },
     {
-      "id": "psv-pcsa00147",
-      "name": "FreedomWars",
-      "subtitle": "Nhập Vai",
-      "platform": "PSV",
-      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcsa00147.png",
-      "version": "1.0",
-      "progress": 100,
-      "status": "Hoàn thành",
-      "engine": "PS Vita rePatch",
-      "updated": "19/12/2026",
-      "added": "2026-12-17",
-      "gameVersion": "PCSA00147 (US)",
-      "description": "Freedom Wars – Một triệu năm để đổi lấy tự do\n\nFreedom Wars là tựa game nhập vai hành động lấy bối cảnh tương lai hậu tận thế, nơi tài nguyên cạn kiệt và nhân loại phải sinh sống trong những thành phố nhà tù mang tên Panopticon. Người chơi vào vai một tù nhân mang bản án một triệu năm, phải thực hiện các nhiệm vụ nguy hiểm để giảm án và giành lại quyền tự do.\n\nVới phong cách anime khoa học viễn tưởng, thế giới đầy bí ẩn và cốt truyện xoay quanh quyền tự do của con người, Freedom Wars là một trong những tựa game mang dấu ấn riêng trên PS Vita.",
-      "howToPlay": "Game kết hợp hành động góc nhìn thứ ba với yếu tố nhập vai và phối hợp đồng đội. Người chơi có thể tùy chỉnh nhân vật, nâng cấp trang bị, giải cứu công dân và đối đầu với những cỗ máy khổng lồ mang tên Abductor. Điểm nổi bật là hệ thống Thorn độc đáo, cho phép di chuyển linh hoạt trong môi trường và hỗ trợ đồng đội.\n\nSinh ra đã mang tội, tồn tại đã là một bản án. Tự do không được ban phát, mà phải tự mình giành lấy!",
-      "credits": [
-        {
-          "role": "Dịch & kỹ thuật",
-          "names": "chuotiron Việt Hóa"
-        }
-      ],
-      "shots": [],
-      "vita": {
-        "titleId": "PCSA00147"
-      },
-      "patch": {
-        "type": "vita",
-        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcsa00147-v1.0-psv-pcsa00147.zip"
-      },
-      "changelog": []
-    },
-    {
       "id": "psv-pcsa00029",
       "name": "uncharted golden abyss",
       "subtitle": "PS Vita (rePatch)",
@@ -573,5 +542,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-19T12:52:45.595Z"
+  "publishedAt": "2026-12-19T12:53:06.634Z"
 }
