@@ -173,14 +173,14 @@
     {
       "id": "psv-pcsa00152",
       "name": "Soul Sacrifice Delta",
-      "subtitle": "PS Vita (rePatch)",
+      "subtitle": "Nhập Vai ",
       "platform": "PSV",
-      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcsa00152.png",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcsa00152.webp",
       "version": "1.0",
       "progress": 100,
       "status": "Hoàn thành",
       "engine": "PS Vita rePatch",
-      "updated": "17/12/2026",
+      "updated": "19/12/2026",
       "added": "2026-12-17",
       "gameVersion": "PCSA00152 (US)",
       "description": "Soul Sacrifice Delta – Cái giá của sức mạnh\n\nSoul Sacrifice Delta là tựa game nhập vai hành động mang phong cách giả tưởng đen tối trên PS Vita, đồng thời là phiên bản mở rộng và hoàn thiện của Soul Sacrifice. Người chơi vào vai một tù nhân tình cờ tìm thấy cuốn sách sống mang tên Librom, từ đó bước vào những ký ức của các pháp sư và khám phá bí mật về thế giới phép thuật.\n\nVới cốt truyện sâu sắc, thế giới huyền bí, hệ thống quái vật lấy cảm hứng từ những câu chuyện cổ tích đen tối và âm nhạc đầy cảm xúc, trò chơi đặt ra những câu hỏi về sức mạnh, lòng nhân từ và sự đánh đổi.",
@@ -563,5 +563,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-19T14:21:35.310Z"
+  "publishedAt": "2026-12-19T14:22:06.930Z"
 }
