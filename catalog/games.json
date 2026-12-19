@@ -485,7 +485,7 @@
     {
       "id": "psv-pcsa00147",
       "name": "Freedom Wars",
-      "subtitle": "PSVita",
+      "subtitle": "Hành động, Phiêu lưu, Thế giới mở",
       "platform": "PSV",
       "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcsa00147.png",
       "version": "1.0",
@@ -563,5 +563,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-19T14:43:45.374Z"
+  "publishedAt": "2026-12-19T14:44:04.667Z"
 }
