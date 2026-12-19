@@ -553,6 +553,36 @@
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcsa00150-v1.0-psv-pcsa00150.zip"
       },
       "changelog": []
+    },
+    {
+      "id": "psv-pcsa00147",
+      "name": "Freedom Wars",
+      "subtitle": "PSVita",
+      "platform": "PSV",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcsa00147.png",
+      "version": "1.0",
+      "progress": 100,
+      "status": "Hoàn thành",
+      "engine": "PS Vita rePatch",
+      "updated": "19/12/2026",
+      "added": "2026-12-19",
+      "gameVersion": "PCSA00147 (US)",
+      "description": "Bản Việt hóa PS Vita (rePatch). Title ID: PCSA00147.",
+      "howToPlay": "Cắm Vita qua USB (VitaShell → SELECT → USB), chọn ổ rồi bấm CHÉP VÀO VITA. Máy cần có plugin rePatch.",
+      "credits": [
+        {
+          "role": "Dịch & kỹ thuật",
+          "names": "chuotiron Việt Hóa"
+        }
+      ],
+      "shots": [],
+      "vita": {
+        "titleId": "PCSA00147"
+      },
+      "patch": {
+        "type": "vita",
+        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcsa00147-v1.0-psv-pcsa00147.zip"
+      }
     }
   ],
   "settings": {
@@ -573,5 +603,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-19T12:55:53.887Z"
+  "publishedAt": "2026-12-19T13:15:43.636Z"
 }
