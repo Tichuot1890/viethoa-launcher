@@ -173,9 +173,9 @@
     {
       "id": "psv-pcsa00152",
       "name": "Soul Sacrifice Delta",
-      "subtitle": "Nhập Vai ",
+      "subtitle": "Hành động, Phiêu lưu, Thế giới mở",
       "platform": "PSV",
-      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcsa00152.webp",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcsa00152.png",
       "version": "1.0",
       "progress": 100,
       "status": "Hoàn thành",
@@ -563,5 +563,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-19T14:26:44.888Z"
+  "publishedAt": "2026-12-19T14:31:53.931Z"
 }
