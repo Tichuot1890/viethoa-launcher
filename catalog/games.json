@@ -136,14 +136,14 @@
     {
       "id": "psv-pcsa00011",
       "name": "Gravity Rush",
-      "subtitle": "PS Vita (rePatch)",
+      "subtitle": "Nhập Vai",
       "platform": "PSV",
-      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcsa00011.png",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcsa00011.webp",
       "version": "1.0",
       "progress": 100,
       "status": "Hoàn thành",
       "engine": "PS Vita rePatch",
-      "updated": "17/12/2026",
+      "updated": "19/12/2026",
       "added": "2026-12-17",
       "gameVersion": "PCSA00011 (US)",
       "description": "Gravity Rush – Khi trọng lực không còn là giới hạn\n\nGravity Rush là tựa game hành động phiêu lưu độc đáo trên PS Vita, đưa người chơi theo chân Kat – cô gái mất trí nhớ sở hữu khả năng điều khiển trọng lực. Cùng chú mèo bí ẩn Dusty, bạn sẽ khám phá thành phố lơ lửng Hekseville, đối đầu với những sinh vật kỳ lạ và từng bước hé lộ bí mật về thân thế của mình.\n\nVới lối chơi sáng tạo, phong cách đồ họa đậm chất anime, âm nhạc cuốn hút và cốt truyện đầy bí ẩn, Gravity Rush mang đến một chuyến phiêu lưu khó quên.\n\nHãy đảo ngược trọng lực, phá vỡ mọi giới hạn và khám phá thế giới theo cách của riêng bạn!",
@@ -563,5 +563,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-19T14:17:40.394Z"
+  "publishedAt": "2026-12-19T14:21:35.310Z"
 }
