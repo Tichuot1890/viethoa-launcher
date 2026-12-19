@@ -138,7 +138,7 @@
       "name": "Gravity Rush",
       "subtitle": "Nhập Vai",
       "platform": "PSV",
-      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcsa00011.webp",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcsa00011.png",
       "version": "1.0",
       "progress": 100,
       "status": "Hoàn thành",
@@ -563,5 +563,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-19T14:22:06.930Z"
+  "publishedAt": "2026-12-19T14:26:44.888Z"
 }
