@@ -227,7 +227,7 @@
       "name": "HotlineMiami2",
       "subtitle": "Nhập Vai - Chặt Chém",
       "platform": "PSV",
-      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcse00402.png",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcse00402.webp",
       "version": "1.0",
       "progress": 100,
       "status": "Hoàn thành",
@@ -651,5 +651,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-19T07:09:50.829Z"
+  "publishedAt": "2026-12-19T07:10:06.689Z"
 }
