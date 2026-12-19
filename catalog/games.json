@@ -522,6 +522,36 @@
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcse00402-v1.0-psv-pcse00402.zip"
       },
       "changelog": []
+    },
+    {
+      "id": "psv-pcsa00150",
+      "name": "No Heroes Allowed: No Puzzles Either!",
+      "subtitle": "PSVita",
+      "platform": "PSV",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcsa00150.png",
+      "version": "1.0",
+      "progress": 100,
+      "status": "Hoàn thành",
+      "engine": "PS Vita rePatch",
+      "updated": "19/12/2026",
+      "added": "2026-12-19",
+      "gameVersion": "PCSA00150 (US)",
+      "description": "Bản Việt hóa PS Vita (rePatch). Title ID: PCSA00150.",
+      "howToPlay": "Cắm Vita qua USB (VitaShell → SELECT → USB), chọn ổ rồi bấm CHÉP VÀO VITA. Máy cần có plugin rePatch.",
+      "credits": [
+        {
+          "role": "Dịch & kỹ thuật",
+          "names": "chuotiron Việt Hóa"
+        }
+      ],
+      "shots": [],
+      "vita": {
+        "titleId": "PCSA00150"
+      },
+      "patch": {
+        "type": "vita",
+        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcsa00150-v1.0-psv-pcsa00150.zip"
+      }
     }
   ],
   "settings": {
@@ -542,5 +572,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-19T12:53:06.634Z"
+  "publishedAt": "2026-12-19T12:55:20.223Z"
 }
