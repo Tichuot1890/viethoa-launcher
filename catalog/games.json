@@ -136,7 +136,7 @@
     {
       "id": "psv-pcsa00011",
       "name": "Gravity Rush",
-      "subtitle": "Nhập Vai",
+      "subtitle": "Phiêu Lưu - Thế Giới Mở",
       "platform": "PSV",
       "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcsa00011.png",
       "version": "1.0",
@@ -563,5 +563,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-19T14:41:08.114Z"
+  "publishedAt": "2026-12-19T14:41:38.199Z"
 }
