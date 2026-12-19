@@ -1,47 +1,6 @@
 {
   "games": [
     {
-      "id": "kingdom-two-crowns",
-      "name": "Kingdom Two Crowns",
-      "subtitle": "Chiến thuật - Xây dựng vương quốc",
-      "platform": "PC",
-      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/kingdom-two-crowns.png",
-      "version": "1.4",
-      "progress": 100,
-      "status": "Hoàn thành",
-      "engine": "Unity",
-      "size": "0,3 MB",
-      "updated": "18/12/2026",
-      "gameVersion": "Steam 2.4.6",
-      "description": "Kingdom Two Crowns – Hai vương miện, một vương quốc\n\nKingdom Two Crowns là tựa game chiến thuật kết hợp xây dựng và sinh tồn, sở hữu phong cách đồ họa Pixel Art tuyệt đẹp. Người chơi vào vai một vị quân vương, cưỡi ngựa khám phá những vùng đất bí ẩn, xây dựng vương quốc từ hai bàn tay trắng và bảo vệ thần dân trước thế lực bóng tối mang tên Greed.\n\nVới âm nhạc du dương, khung cảnh thiên nhiên sống động và sự chuyển đổi ngày đêm đầy cuốn hút, trò chơi mang đến trải nghiệm vừa thư giãn, vừa thử thách tư duy quản lý.",
-      "howToPlay": "Người chơi thu thập vàng, chiêu mộ thần dân, phát triển kinh tế, xây dựng công trình phòng thủ và mở rộng lãnh thổ qua nhiều hòn đảo. Game có hệ thống mùa, thú cưỡi đặc biệt và nhiều bí mật chờ khám phá. Bạn có thể chơi một mình hoặc phối hợp cùng bạn bè trong chế độ hai người.\n\nKhởi đầu với một chiếc vương miện, xây dựng bằng trí tuệ và gìn giữ bằng lòng kiên định – hãy tạo nên một vương quốc trường tồn!",
-      "changelog": [
-        "1.4 - Hỗ trợ bản game 2.4.6"
-      ],
-      "credits": [
-        {
-          "role": "Dịch & kỹ thuật",
-          "names": "chuotiron"
-        },
-        {
-          "role": "Font",
-          "names": "Be Vietnam Pro (SIL OFL 1.1)"
-        }
-      ],
-      "patch": {
-        "type": "installer",
-        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/kingdom-two-crowns-v1.4-kingdom-two-crowns.zip"
-      },
-      "added": "2026-12-11",
-      "shots": [
-        "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/shots/kingdom-two-crowns/1.jpg",
-        "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/shots/kingdom-two-crowns/2.jpg",
-        "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/shots/kingdom-two-crowns/3.jpg",
-        "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/shots/kingdom-two-crowns/4.jpg",
-        "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/shots/kingdom-two-crowns/5.jpg"
-      ]
-    },
-    {
       "id": "jackie-chan-stuntmaster",
       "name": "Jackie Chan Stuntmaster",
       "subtitle": "Hành động - Đi cảnh",
@@ -603,5 +562,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-19T13:35:52.916Z"
+  "publishedAt": "2026-12-19T14:15:08.420Z"
 }
