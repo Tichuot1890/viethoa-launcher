@@ -256,14 +256,14 @@
     {
       "id": "psv-pcsa00150",
       "name": "No heroes allow",
-      "subtitle": "PS Vita (rePatch)",
+      "subtitle": "Thư Giản - Vui Nhộn",
       "platform": "PSV",
       "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcsa00150.png",
       "version": "1.0",
       "progress": 100,
       "status": "Hoàn thành",
       "engine": "PS Vita rePatch",
-      "updated": "17/12/2026",
+      "updated": "19/12/2026",
       "added": "2026-12-17",
       "gameVersion": "PCSA00150 (US)",
       "description": "Bản Việt hóa PS Vita (rePatch). Title ID: PCSA00150.",
@@ -281,7 +281,8 @@
       "patch": {
         "type": "vita",
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcsa00150-v1.0-psv-pcsa00150.zip"
-      }
+      },
+      "changelog": []
     },
     {
       "id": "psv-pcsa00147",
@@ -651,5 +652,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-19T07:10:06.689Z"
+  "publishedAt": "2026-12-19T07:10:42.697Z"
 }
