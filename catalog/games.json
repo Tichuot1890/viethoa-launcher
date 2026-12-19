@@ -600,6 +600,36 @@
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcse00049-v1.0-psv-pcse00049.zip"
       },
       "changelog": []
+    },
+    {
+      "id": "psv-pcse00089",
+      "name": "Need for Speed: Most Wanted",
+      "subtitle": "PS Vita (rePatch)",
+      "platform": "PSV",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcse00089.png",
+      "version": "1.0",
+      "progress": 100,
+      "status": "Hoàn thành",
+      "engine": "PS Vita rePatch",
+      "updated": "19/12/2026",
+      "added": "2026-12-19",
+      "gameVersion": "PCSE00089 (US)",
+      "description": "Bản Việt hóa PS Vita (rePatch). Title ID: PCSE00089.",
+      "howToPlay": "Cắm Vita qua USB (VitaShell → SELECT → USB), chọn ổ rồi bấm CHÉP VÀO VITA. Máy cần có plugin rePatch.",
+      "credits": [
+        {
+          "role": "Dịch & kỹ thuật",
+          "names": "chuotiron Việt Hóa"
+        }
+      ],
+      "shots": [],
+      "vita": {
+        "titleId": "PCSE00089"
+      },
+      "patch": {
+        "type": "vita",
+        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcse00089-v1.0-psv-pcse00089.zip"
+      }
     }
   ],
   "settings": {
@@ -620,5 +650,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-18T06:24:27.735Z"
+  "publishedAt": "2026-12-19T01:18:19.858Z"
 }
