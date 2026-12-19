@@ -194,14 +194,14 @@
     {
       "id": "psv-hotline-miami-2",
       "name": "Hotline Miami",
-      "subtitle": "PS Vita (rePatch)",
+      "subtitle": "Nhập Vai - Chặt Chém",
       "platform": "PSV",
-      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-hotline-miami-2.webp",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-hotline-miami-2.png",
       "version": "1.0",
       "progress": 100,
       "status": "Hoàn thành",
       "engine": "PS Vita rePatch",
-      "updated": "17/12/2026",
+      "updated": "19/12/2026",
       "added": "2026-12-17",
       "gameVersion": "PCSE00249 (US)",
       "description": "Hotline Miami là tựa game hành động góc nhìn từ trên xuống, lấy bối cảnh thành phố Miami năm 1989. Người chơi vào vai một nhân vật bí ẩn liên tục nhận được những cuộc điện thoại với các nhiệm vụ kỳ lạ, từng bước bị cuốn vào một câu chuyện đầy âm mưu và những bí mật đen tối.\n\nVới đồ họa pixel mang đậm phong cách retro, sắc màu neon rực rỡ và nhạc điện tử Synthwave đặc trưng, Hotline Miami tạo nên một trải nghiệm khác biệt, kịch tính và đầy ám ảnh.",
@@ -651,5 +651,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-19T07:09:04.541Z"
+  "publishedAt": "2026-12-19T07:09:16.755Z"
 }
