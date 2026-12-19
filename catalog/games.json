@@ -223,37 +223,6 @@
       "changelog": []
     },
     {
-      "id": "psv-pcse00402",
-      "name": "HotlineMiami2",
-      "subtitle": "Nhập Vai - Chặt Chém",
-      "platform": "PSV",
-      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcse00402.webp",
-      "version": "1.0",
-      "progress": 100,
-      "status": "Hoàn thành",
-      "engine": "PS Vita rePatch",
-      "updated": "19/12/2026",
-      "added": "2026-12-17",
-      "gameVersion": "PCSE00402 (US)",
-      "description": "Hotline Miami 2: Wrong Number – Vòng xoáy của quá khứ\n\nHotline Miami 2: Wrong Number là phần tiếp theo và cũng là chương kết của dòng game Hotline Miami. Trò chơi mở rộng câu chuyện qua góc nhìn của nhiều nhân vật khác nhau, đan xen giữa quá khứ và hiện tại, từng bước hé lộ những bí mật còn bỏ ngỏ từ phần đầu.\n\nVẫn giữ phong cách đồ họa pixel retro, sắc màu neon đặc trưng và âm nhạc Synthwave, phần hai mang đến một câu chuyện phức tạp, u tối và giàu chiều sâu tâm lý hơn.",
-      "howToPlay": "Game tiếp tục sử dụng góc nhìn từ trên xuống với lối chơi hành động nhịp độ nhanh, đòi hỏi khả năng quan sát, phản xạ và tư duy chiến thuật. Mỗi nhân vật sở hữu khả năng và phong cách chơi riêng biệt. Các màn chơi được mở rộng về quy mô, độ phức tạp và thử thách so với phần đầu.\nKhi quá khứ và hiện tại giao thoa, ranh giới giữa sự thật và ảo giác dần biến mất. Liệu mọi chuyện có thực sự kết thúc sau cuộc gọi cuối cùng?\nLưu ý: Game được ESRB xếp hạng M (17+) do nội dung bạo lực mạnh và chủ đề trưởng thành.",
-      "credits": [
-        {
-          "role": "Dịch & kỹ thuật",
-          "names": "chuotiron Việt Hóa"
-        }
-      ],
-      "shots": [],
-      "vita": {
-        "titleId": "PCSE00402"
-      },
-      "patch": {
-        "type": "vita",
-        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcse00402-v1.0-psv-pcse00402.zip"
-      },
-      "changelog": []
-    },
-    {
       "id": "psv-pcsa00150",
       "name": "No heroes allow",
       "subtitle": "Thư Giản - Vui Nhộn",
@@ -652,5 +621,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-19T12:10:22.360Z"
+  "publishedAt": "2026-12-19T12:32:33.934Z"
 }
