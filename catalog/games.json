@@ -573,17 +573,17 @@
     },
     {
       "id": "psv-pcse00049",
-      "name": "PCSE00049",
-      "subtitle": "PS Vita (rePatch)",
+      "name": "CastleStorm",
+      "subtitle": "Chiến Thuật",
       "platform": "PSV",
       "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcse00049.png",
       "version": "1.0",
       "progress": 100,
       "status": "Hoàn thành",
       "engine": "PS Vita rePatch",
-      "updated": "18/12/2026",
+      "updated": "19/12/2026",
       "added": "2026-12-18",
-      "gameVersion": "PCSE00049 (US)",
+      "gameVersion": "PCSE00049 (EU)",
       "description": "CastleStorm – Cuộc đại chiến thành trì\n\nCastleStorm là tựa game chiến thuật kết hợp thủ thành và hành động trên PS Vita, lấy bối cảnh cuộc đối đầu giữa các hiệp sĩ và chiến binh Viking trong thế giới trung cổ giả tưởng. Với đồ họa hoạt hình 2.5D đẹp mắt, cốt truyện hài hước và cơ chế phá hủy công trình dựa trên vật lý, trò chơi mang đến trải nghiệm chiến thuật độc đáo và đầy thú vị.",
       "howToPlay": "Người chơi xây dựng và tùy chỉnh lâu đài, quản lý tài nguyên, triển khai quân đội, điều khiển anh hùng và sử dụng phép thuật để giành chiến thắng. Game kết hợp nhiều yếu tố từ chiến thuật thời gian thực, phòng thủ thành trì đến hành động nhập vai, cùng hệ thống nâng cấp phong phú và nhiều chế độ chơi hấp dẫn.\n\nKiến tạo thành trì, dẫn dắt đội quân và thể hiện tài thao lược của bạn trong cuộc tranh tài giữa hai vương quốc!",
       "credits": [
@@ -652,5 +652,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-19T07:12:20.257Z"
+  "publishedAt": "2026-12-19T08:42:19.486Z"
 }
