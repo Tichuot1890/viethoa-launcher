@@ -601,6 +601,36 @@
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcse00089-v1.0-psv-pcse00089.zip"
       },
       "changelog": []
+    },
+    {
+      "id": "psv-pcse00402",
+      "name": "Hotline Miami 2 - Wrong Number",
+      "subtitle": "PSVita",
+      "platform": "PSV",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcse00402.webp",
+      "version": "1.0",
+      "progress": 100,
+      "status": "Hoàn thành",
+      "engine": "PS Vita rePatch",
+      "updated": "19/12/2026",
+      "added": "2026-12-19",
+      "gameVersion": "PCSE00402 (US)",
+      "description": "Bản Việt hóa PS Vita (rePatch). Title ID: PCSE00402.",
+      "howToPlay": "Cắm Vita qua USB (VitaShell → SELECT → USB), chọn ổ rồi bấm CHÉP VÀO VITA. Máy cần có plugin rePatch.",
+      "credits": [
+        {
+          "role": "Dịch & kỹ thuật",
+          "names": "chuotiron Việt Hóa"
+        }
+      ],
+      "shots": [],
+      "vita": {
+        "titleId": "PCSE00402"
+      },
+      "patch": {
+        "type": "vita",
+        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcse00402-v1.0-psv-pcse00402.zip"
+      }
     }
   ],
   "settings": {
@@ -621,5 +651,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-19T12:32:33.934Z"
+  "publishedAt": "2026-12-19T12:35:12.311Z"
 }
