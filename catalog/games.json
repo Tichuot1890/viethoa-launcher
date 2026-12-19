@@ -536,8 +536,8 @@
       "updated": "19/12/2026",
       "added": "2026-12-19",
       "gameVersion": "PCSA00150 (US)",
-      "description": "Bản Việt hóa PS Vita (rePatch). Title ID: PCSA00150.",
-      "howToPlay": "Cắm Vita qua USB (VitaShell → SELECT → USB), chọn ổ rồi bấm CHÉP VÀO VITA. Máy cần có plugin rePatch.",
+      "description": "No Heroes Allowed: No Puzzles Either! – Khi phản diện trở thành nhân vật chính\n\nNo Heroes Allowed: No Puzzles Either! là tựa game giải đố kết hợp chiến thuật độc đáo trên PS Vita. Thay vì vào vai những anh hùng giải cứu thế giới, người chơi sẽ đồng hành cùng Ma Vương Badman, triệu hồi đội quân quái vật để bảo vệ thế giới bóng tối trước sự xâm nhập của các anh hùng.\n\nVới đồ họa Pixel Art cổ điển, nội dung hài hước và ý tưởng đảo ngược mô típ anh hùng truyền thống, trò chơi mang đến trải nghiệm mới lạ và đầy sáng tạo.",
+      "howToPlay": "Game kết hợp cơ chế giải đố Match-3 với chiến thuật quản lý quái vật. Người chơi ghép các khối cùng loại để triệu hồi sinh vật, phát triển đội quân và vượt qua các thử thách ngày càng khó. Hệ thống tiến hóa quái vật đa dạng cùng các chế độ Cốt truyện, Sinh tồn và Luyện tập tạo nên chiều sâu cho lối chơi.\n\nKhông phải anh hùng nào cũng là người chiến thắng – lần này, hãy để Ma Vương viết nên câu chuyện của riêng mình!",
       "credits": [
         {
           "role": "Dịch & kỹ thuật",
@@ -551,7 +551,8 @@
       "patch": {
         "type": "vita",
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcsa00150-v1.0-psv-pcsa00150.zip"
-      }
+      },
+      "changelog": []
     }
   ],
   "settings": {
@@ -572,5 +573,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-19T12:55:20.223Z"
+  "publishedAt": "2026-12-19T12:55:53.887Z"
 }
