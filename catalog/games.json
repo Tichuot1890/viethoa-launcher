@@ -454,7 +454,7 @@
     {
       "id": "psv-pcsa00150",
       "name": "No Heroes Allowed: No Puzzles Either!",
-      "subtitle": "PSVita",
+      "subtitle": "Chiến thuật, Giải đố, Quản lý hầm ngục",
       "platform": "PSV",
       "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcsa00150.png",
       "version": "1.0",
@@ -563,5 +563,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-19T14:44:04.667Z"
+  "publishedAt": "2026-12-19T14:44:54.052Z"
 }
