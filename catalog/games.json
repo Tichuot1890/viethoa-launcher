@@ -42,54 +42,6 @@
       ]
     },
     {
-      "id": "patapon",
-      "name": "Patapon",
-      "subtitle": "Nhịp điệu - Chiến thuật",
-      "platform": "PSP",
-      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/patapon.svg",
-      "version": "1.0",
-      "progress": 100,
-      "status": "Hoàn thành",
-      "engine": "PSP ISO",
-      "size": "5,8 MB",
-      "updated": "26/11/2026",
-      "gameVersion": "USA (UCUS-98711)",
-      "description": "Toàn bộ hội thoại, menu, vật phẩm, nhiệm vụ, thông báo lưu game.\nFont chữ có đầy đủ dấu tiếng Việt.\nMàn hình tiêu đề, trang khế ước, 25 trang Mẹo, bảng chỉ số đội quân.\nGiữ nguyên tiếng Anh: MISSION COMPLETE, FEVER, COMBO, video mở đầu, danh sách tác giả.",
-      "howToPlay": "Chơi bằng giả lập PPSSPP (máy tính, điện thoại) hoặc máy PSP đã cài CFW.\nChép file \"Patapon (USA) [VN].iso\" vào máy và mở như game bình thường.",
-      "changelog": [
-        "1.0 - Phát hành"
-      ],
-      "credits": [
-        {
-          "role": "Dịch & kỹ thuật",
-          "names": "chuotiron"
-        }
-      ],
-      "patch": {
-        "type": "xdelta",
-        "file": "Patapon_VietHoa.xdelta",
-        "output": "Patapon (USA) [VN].iso",
-        "source": {
-          "hint": "Patapon (USA).iso",
-          "ext": [
-            "iso"
-          ],
-          "size": 341016576,
-          "md5": "ec744df36a51de776962e97df8135d7c"
-        },
-        "outputMd5": "f4c00d397dd31349b0eeced423071cd0",
-        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/patapon-v1.0-patapon.zip"
-      },
-      "added": "2026-11-26",
-      "shots": [
-        "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/shots/patapon/1.jpg",
-        "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/shots/patapon/2.jpg",
-        "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/shots/patapon/3.jpg",
-        "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/shots/patapon/4.jpg",
-        "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/shots/patapon/5.jpg"
-      ]
-    },
-    {
       "id": "jackie-chan-stuntmaster",
       "name": "Jackie Chan Stuntmaster",
       "subtitle": "Hành động - Đi cảnh",
@@ -651,5 +603,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-19T12:35:12.311Z"
+  "publishedAt": "2026-12-19T12:38:20.701Z"
 }
