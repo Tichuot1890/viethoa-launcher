@@ -225,14 +225,14 @@
     {
       "id": "psv-pcse00402",
       "name": "HotlineMiami2",
-      "subtitle": "PS Vita (rePatch)",
+      "subtitle": "Nhập Vai - Chặt Chém",
       "platform": "PSV",
-      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcse00402.webp",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcse00402.png",
       "version": "1.0",
       "progress": 100,
       "status": "Hoàn thành",
       "engine": "PS Vita rePatch",
-      "updated": "17/12/2026",
+      "updated": "19/12/2026",
       "added": "2026-12-17",
       "gameVersion": "PCSE00402 (US)",
       "description": "Hotline Miami 2: Wrong Number – Vòng xoáy của quá khứ\n\nHotline Miami 2: Wrong Number là phần tiếp theo và cũng là chương kết của dòng game Hotline Miami. Trò chơi mở rộng câu chuyện qua góc nhìn của nhiều nhân vật khác nhau, đan xen giữa quá khứ và hiện tại, từng bước hé lộ những bí mật còn bỏ ngỏ từ phần đầu.\n\nVẫn giữ phong cách đồ họa pixel retro, sắc màu neon đặc trưng và âm nhạc Synthwave, phần hai mang đến một câu chuyện phức tạp, u tối và giàu chiều sâu tâm lý hơn.",
@@ -651,5 +651,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-19T01:19:01.342Z"
+  "publishedAt": "2026-12-19T07:09:04.541Z"
 }
