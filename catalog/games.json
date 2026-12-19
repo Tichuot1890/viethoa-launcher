@@ -392,7 +392,7 @@
     {
       "id": "psv-pcse00089",
       "name": "Need for Speed: Most Wanted",
-      "subtitle": "PS Vita (rePatch)",
+      "subtitle": "Đua Xe",
       "platform": "PSV",
       "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcse00089.png",
       "version": "1.0",
@@ -563,5 +563,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-19T14:36:08.764Z"
+  "publishedAt": "2026-12-19T14:41:08.114Z"
 }
