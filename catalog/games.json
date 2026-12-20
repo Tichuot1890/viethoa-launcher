@@ -653,9 +653,9 @@
     {
       "id": "kingdom-two-crowns",
       "name": "Kingdom Two Crowns",
-      "subtitle": "",
+      "subtitle": "Nhập Vai - Chiến Thuật",
       "platform": "PC",
-      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/kingdom-two-crowns.svg?v=1006",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/kingdom-two-crowns.png?v=2017235",
       "version": "1.4",
       "progress": 100,
       "status": "Hoàn thành",
@@ -663,7 +663,7 @@
       "updated": "20/12/2026",
       "added": "2026-12-20",
       "gameVersion": "",
-      "description": "",
+      "description": "Kingdom Two Crowns – Hai vương miện, một vương quốc\n\nKingdom Two Crowns là tựa game chiến thuật kết hợp xây dựng và sinh tồn, sở hữu phong cách đồ họa Pixel Art tuyệt đẹp. Người chơi vào vai một vị quân vương, cưỡi ngựa khám phá những vùng đất bí ẩn, xây dựng vương quốc từ hai bàn tay trắng và bảo vệ thần dân trước thế lực bóng tối mang tên Greed.\n\nVới âm nhạc du dương, khung cảnh thiên nhiên sống động và sự chuyển đổi ngày đêm đầy cuốn hút, trò chơi mang đến trải nghiệm vừa thư giãn, vừa thử thách tư duy quản lý.",
       "credits": [
         {
           "role": "Dịch & kỹ thuật",
@@ -677,7 +677,9 @@
       },
       "detect": {
         "files": []
-      }
+      },
+      "howToPlay": "Người chơi thu thập vàng, chiêu mộ thần dân, phát triển kinh tế, xây dựng công trình phòng thủ và mở rộng lãnh thổ qua nhiều hòn đảo. Game có hệ thống mùa, thú cưỡi đặc biệt và nhiều bí mật chờ khám phá. Bạn có thể chơi một mình hoặc phối hợp cùng bạn bè trong chế độ hai người.\n\nKhởi đầu với một chiếc vương miện, xây dựng bằng trí tuệ và gìn giữ bằng lòng kiên định – hãy tạo nên một vương quốc trường tồn!",
+      "changelog": []
     }
   ],
   "settings": {
@@ -698,5 +700,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-20T08:28:15.072Z"
+  "publishedAt": "2026-12-20T08:29:22.940Z"
 }
