@@ -686,7 +686,7 @@
       "name": "Need For Speed - Most Wanted",
       "subtitle": "Đua Xe",
       "platform": "PSP",
-      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/need-for-speed-most-wanted.png?v=1805292",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/need-for-speed-most-wanted.png?v=2075415",
       "version": "1.0",
       "progress": 100,
       "status": "Hoàn thành",
@@ -694,7 +694,7 @@
       "updated": "20/12/2026",
       "added": "2026-12-20",
       "gameVersion": "",
-      "description": "",
+      "description": "Need for Speed: Most Wanted 5-1-0 – Huyền thoại tốc độ\nThể loại: Đua xe (Racing), hành động, đua xe đường phố, Arcade.\n\nNeed for Speed: Most Wanted 5-1-0 là phiên bản được phát triển dành riêng cho PSP, ra mắt năm 2005. Trò chơi đưa người chơi vào thế giới đua xe đường phố với những siêu xe danh tiếng, các cuộc truy đuổi kịch tính và hành trình chinh phục danh sách 15 tay đua Blacklist.\n\nVới đồ họa 3D mang đậm phong cách cổ điển, âm nhạc sôi động và hệ thống tùy chỉnh xe đa dạng, đây là một trong những tựa game đua xe đáng nhớ trên PSP.",
       "credits": [
         {
           "role": "Dịch & kỹ thuật",
@@ -713,7 +713,9 @@
           ]
         },
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/need-for-speed-most-wanted-v1.0-need-for-speed-most-wanted.zip"
-      }
+      },
+      "howToPlay": "Người chơi tham gia các giải đua, tích lũy tiền thưởng, mở khóa xe mới và nâng cấp hiệu suất phương tiện. Bên cạnh chế độ Career, game còn sở hữu chế độ Tuner Takedown độc đáo, cho phép người chơi nhập vai cảnh sát trong các cuộc truy đuổi giả lập.\n\nNhững cỗ máy tốc độ, những đối thủ đáng gờm và danh hiệu Most Wanted đang chờ đợi – hãy khẳng định bản lĩnh trên đường đua ảo!",
+      "changelog": []
     },
     {
       "id": "sendmoremen",
@@ -765,5 +767,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-20T08:54:31.581Z"
+  "publishedAt": "2026-12-20T08:59:54.960Z"
 }
