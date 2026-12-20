@@ -728,7 +728,7 @@
       "updated": "20/12/2026",
       "added": "2026-12-20",
       "gameVersion": "",
-      "description": "",
+      "description": "Send More Men – Cuộc chiến của những đạo quân\n\nThể loại: Chiến thuật, mô phỏng chiến trận (Battle Simulator), Sandbox, hành động, Indie.\n\nGiới thiệu\n\nSend More Men là tựa game mô phỏng chiến trận quy mô lớn do Loktar phát triển, kết hợp đồ họa Pixel Art với hệ thống AI độc lập cho từng binh sĩ. Trò chơi tái hiện nhiều thời đại khác nhau, từ cổ đại, trung cổ đến hiện đại và khoa học viễn tưởng, cho phép các đội quân thuộc những thời kỳ khác nhau cùng xuất hiện trên một bản đồ.",
       "credits": [
         {
           "role": "Dịch & kỹ thuật",
@@ -742,7 +742,9 @@
       },
       "detect": {
         "files": []
-      }
+      },
+      "howToPlay": "Người chơi có thể tạo đội quân riêng, tùy chỉnh nhân vật, thiết kế bản đồ và quan sát các trận đấu mô phỏng. Game sở hữu nhiều chế độ như trận đấu tùy chỉnh, giải đấu, kịch bản lịch sử và chơi phối hợp cùng bạn bè. Bản cập nhật mới còn hỗ trợ thử nghiệm quy mô lên đến 3.000 binh sĩ trong chế độ chơi đơn.\n\nKhông giới hạn thời đại, không giới hạn trí tưởng tượng – mỗi trận đấu là một kịch bản hoàn toàn khác biệt!\n\nLưu ý: Game đang trong giai đoạn Early Access và có tùy chọn tắt hiệu ứng bạo lực đồ họa.",
+      "changelog": []
     }
   ],
   "settings": {
@@ -763,5 +765,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-20T08:53:42.037Z"
+  "publishedAt": "2026-12-20T08:54:31.581Z"
 }
