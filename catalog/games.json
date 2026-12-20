@@ -587,6 +587,36 @@
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcse00004-v1.02-psv-pcse00004.zip"
       },
       "changelog": []
+    },
+    {
+      "id": "psv-pcsa00014",
+      "name": "Unit 13",
+      "subtitle": "PSVita",
+      "platform": "PSV",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcsa00014.png?v=2222689",
+      "version": "1.0",
+      "progress": 100,
+      "status": "Hoàn thành",
+      "engine": "PS Vita rePatch",
+      "updated": "20/12/2026",
+      "added": "2026-12-20",
+      "gameVersion": "PCSA00014 (US)",
+      "description": "Bản Việt hóa PS Vita (rePatch). Title ID: PCSA00014.",
+      "howToPlay": "Cắm Vita qua USB (VitaShell → SELECT → USB), chọn ổ rồi bấm CHÉP VÀO VITA. Máy cần có plugin rePatch.",
+      "credits": [
+        {
+          "role": "Dịch & kỹ thuật",
+          "names": "chuotiron Việt Hóa"
+        }
+      ],
+      "shots": [],
+      "vita": {
+        "titleId": "PCSA00014"
+      },
+      "patch": {
+        "type": "vita",
+        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcsa00014-v1.0-psv-pcsa00014.zip"
+      }
     }
   ],
   "settings": {
@@ -607,5 +637,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-20T07:09:44.845Z"
+  "publishedAt": "2026-12-20T07:23:55.255Z"
 }
