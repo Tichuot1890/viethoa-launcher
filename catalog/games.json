@@ -586,6 +586,49 @@
         },
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcse00004-v1.02-psv-pcse00004.zip"
       }
+    },
+    {
+      "id": "psv-pcse00004-2",
+      "name": "Ultimate Marvel vs. Capcom 3",
+      "subtitle": "PSVita",
+      "platform": "PSV",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcse00004-2.png?v=1506220",
+      "version": "1.02",
+      "progress": 100,
+      "status": "Hoàn thành",
+      "engine": "PS Vita rePatch",
+      "updated": "20/12/2026",
+      "added": "2026-12-20",
+      "gameVersion": "PCSE00004 (US)",
+      "description": "Bản Việt hóa PS Vita (rePatch). Title ID: PCSE00004.",
+      "howToPlay": "Cắm Vita qua USB (VitaShell → SELECT → USB), chọn ổ rồi bấm CHÉP VÀO VITA. Launcher tự lấy file nativeArc/nativeArc.psarc gốc của game trên thẻ, chèn bản Việt hóa rồi ghi lại vào rePatch (kèm bản update). Cần thẻ trống ~2GB và vài phút. Máy cần plugin rePatch.",
+      "credits": [
+        {
+          "role": "Dịch & kỹ thuật",
+          "names": "chuotiron Việt Hóa"
+        }
+      ],
+      "shots": [],
+      "vita": {
+        "titleId": "PCSE00004"
+      },
+      "patch": {
+        "type": "vita",
+        "build": {
+          "kind": "psarc",
+          "source": "nativeArc/nativeArc.psarc",
+          "sourceSize": 1328672382,
+          "modsDir": "mods",
+          "output": "nativeArc/nativeArc.psarc",
+          "extraCopy": [
+            {
+              "from": "nativePatch.psarc",
+              "to": "nativeArc/nativePatch.psarc"
+            }
+          ]
+        },
+        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcse00004-2-v1.02-psv-pcse00004-2.zip"
+      }
     }
   ],
   "settings": {
@@ -606,5 +649,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-19T17:22:00.506Z"
+  "publishedAt": "2026-12-20T07:08:09.588Z"
 }
