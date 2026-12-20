@@ -632,8 +632,8 @@
       "updated": "20/12/2026",
       "added": "2026-12-20",
       "gameVersion": "PCSF00465 (EU)",
-      "description": "Bản Việt hóa PS Vita cho Helldivers. Dịch toàn bộ văn bản + font tiếng Việt có dấu. Giữ nguyên tên riêng (Helldivers, Super Earth, Stratagem...). Title ID: PCSF00465.",
-      "howToPlay": "Cắm Vita qua USB (VitaShell → SELECT → USB), chọn ổ rồi bấm CHÉP VÀO VITA. Launcher chép bản dịch vào ux0:rePatch/PCSF00465/. Khởi động lại Vita rồi vào game. Lưu ý: để ngôn ngữ hệ thống Vita là English (bản dịch thay cả 2 bản tiếng Anh). Máy cần plugin rePatch.",
+      "description": "Helldivers: Dive Harder – Cuộc chiến bảo vệ thiên hà\n\nThể loại: Hành động, bắn súng góc nhìn từ trên xuống (Top-down Shooter), chiến thuật, khoa học viễn tưởng, phối hợp đồng đội (Co-op).\n\nHelldivers: Dive Harder là tựa game hành động khoa học viễn tưởng kết hợp chiến thuật do Arrowhead Game Studios phát triển. Người chơi trở thành thành viên của lực lượng Helldivers, thực hiện các nhiệm vụ trên những hành tinh xa xôi nhằm bảo vệ Siêu Trái Đất (Super Earth) trước ba thế lực ngoài hành tinh.\n\nVới bối cảnh tương lai, phong cách châm biếm độc đáo và hệ thống nhiệm vụ phong phú, trò chơi mang đến trải nghiệm hành động đầy kịch tính trên PS Vita.",
+      "howToPlay": "Game sử dụng góc nhìn từ trên xuống, kết hợp cơ chế Twin-stick Shooter với lối chơi phối hợp đồng đội tối đa 4 người. Người chơi hoàn thành nhiệm vụ, mở khóa trang bị, phát triển nhân vật và sử dụng hệ thống hỗ trợ Stratagem độc đáo. Phiên bản Dive Harder bổ sung chế độ Proving Grounds cùng nhiều thử thách mới.\n\nMột thiên hà rộng lớn, vô số thử thách và một sứ mệnh chung – tương lai của Siêu Trái Đất phụ thuộc vào tinh thần đồng đội!",
       "credits": [
         {
           "role": "Dịch & kỹ thuật",
@@ -669,5 +669,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-20T07:43:12.644Z"
+  "publishedAt": "2026-12-20T07:46:07.975Z"
 }
