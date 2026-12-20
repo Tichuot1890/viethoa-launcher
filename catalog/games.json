@@ -618,6 +618,37 @@
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcsa00014-v1.0-psv-pcsa00014.zip"
       },
       "changelog": []
+    },
+    {
+      "id": "psv-pcsf00465",
+      "name": "Helldivers: Dive Harder ",
+      "subtitle": "Hành động, Chiến Thuật",
+      "platform": "PSV",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcsf00465.svg?v=9058",
+      "version": "07.04",
+      "progress": 100,
+      "status": "Hoàn thành",
+      "engine": "PS Vita rePatch",
+      "updated": "20/12/2026",
+      "added": "2026-12-20",
+      "gameVersion": "PCSF00465 (EU)",
+      "description": "Bản Việt hóa PS Vita cho Helldivers. Dịch toàn bộ văn bản + font tiếng Việt có dấu. Giữ nguyên tên riêng (Helldivers, Super Earth, Stratagem...). Title ID: PCSF00465.",
+      "howToPlay": "Cắm Vita qua USB (VitaShell → SELECT → USB), chọn ổ rồi bấm CHÉP VÀO VITA. Launcher chép bản dịch vào ux0:rePatch/PCSF00465/. Khởi động lại Vita rồi vào game. Lưu ý: để ngôn ngữ hệ thống Vita là English (bản dịch thay cả 2 bản tiếng Anh). Máy cần plugin rePatch.",
+      "credits": [
+        {
+          "role": "Dịch & kỹ thuật",
+          "names": ""
+        }
+      ],
+      "shots": [],
+      "vita": {
+        "titleId": "PCSF00465"
+      },
+      "patch": {
+        "type": "vita",
+        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcsf00465-v07.04-psv-pcsf00465.zip"
+      },
+      "changelog": []
     }
   ],
   "settings": {
@@ -638,5 +669,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-20T07:24:38.669Z"
+  "publishedAt": "2026-12-20T07:43:12.644Z"
 }
