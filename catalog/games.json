@@ -680,6 +680,40 @@
       },
       "howToPlay": "Người chơi thu thập vàng, chiêu mộ thần dân, phát triển kinh tế, xây dựng công trình phòng thủ và mở rộng lãnh thổ qua nhiều hòn đảo. Game có hệ thống mùa, thú cưỡi đặc biệt và nhiều bí mật chờ khám phá. Bạn có thể chơi một mình hoặc phối hợp cùng bạn bè trong chế độ hai người.\n\nKhởi đầu với một chiếc vương miện, xây dựng bằng trí tuệ và gìn giữ bằng lòng kiên định – hãy tạo nên một vương quốc trường tồn!",
       "changelog": []
+    },
+    {
+      "id": "need-for-speed-most-wanted",
+      "name": "Need For Speed - Most Wanted",
+      "subtitle": "Đua Xe",
+      "platform": "PSP",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/need-for-speed-most-wanted.png?v=1805292",
+      "version": "1.0",
+      "progress": 100,
+      "status": "Hoàn thành",
+      "engine": "",
+      "updated": "20/12/2026",
+      "added": "2026-12-20",
+      "gameVersion": "",
+      "description": "",
+      "credits": [
+        {
+          "role": "Dịch & kỹ thuật",
+          "names": "chuotiron Việt Hóa"
+        }
+      ],
+      "shots": [],
+      "patch": {
+        "type": "xdelta",
+        "file": "NFS_MW_VietHoa.xdelta",
+        "output": "Need For Speed - VH",
+        "source": {
+          "hint": "",
+          "ext": [
+            "iso"
+          ]
+        },
+        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/need-for-speed-most-wanted-v1.0-need-for-speed-most-wanted.zip"
+      }
     }
   ],
   "settings": {
@@ -700,5 +734,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-20T08:29:22.940Z"
+  "publishedAt": "2026-12-20T08:46:48.802Z"
 }
