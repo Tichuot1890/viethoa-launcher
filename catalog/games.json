@@ -591,7 +591,7 @@
     {
       "id": "psv-pcsa00014",
       "name": "Unit 13",
-      "subtitle": "PSVita",
+      "subtitle": "Hành Động, Góc Nhìn Thứ 2",
       "platform": "PSV",
       "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcsa00014.png?v=2222689",
       "version": "1.0",
@@ -601,8 +601,8 @@
       "updated": "20/12/2026",
       "added": "2026-12-20",
       "gameVersion": "PCSA00014 (US)",
-      "description": "Bản Việt hóa PS Vita (rePatch). Title ID: PCSA00014.",
-      "howToPlay": "Cắm Vita qua USB (VitaShell → SELECT → USB), chọn ổ rồi bấm CHÉP VÀO VITA. Máy cần có plugin rePatch.",
+      "description": "Unit 13 – Biệt đội tinh nhuệ\n\nUnit 13 là tựa game hành động bắn súng góc nhìn thứ ba được Zipper Interactive phát triển dành riêng cho PS Vita. Người chơi vào vai thành viên của một đơn vị đặc nhiệm tinh nhuệ, thực hiện hàng loạt nhiệm vụ trong những khu vực xung đột giả tưởng trên thế giới.\n\nVới đồ họa 3D ấn tượng, bối cảnh quân sự hiện đại và hệ thống nhiệm vụ đa dạng, trò chơi mang đến trải nghiệm hành động kết hợp chiến thuật đặc sắc trên hệ máy cầm tay.",
+      "howToPlay": "Game cho phép người chơi lựa chọn giữa 6 nhân vật với những chuyên môn riêng biệt, trải nghiệm 36 nhiệm vụ chính với nhiều mục tiêu và độ khó khác nhau. Hệ thống phát triển nhân vật, mở khóa trang bị, chấm điểm thành tích và chế độ phối hợp hai người tạo nên chiều sâu cũng như giá trị chơi lại.\n\nMỗi nhiệm vụ là một thử thách, mỗi quyết định đều ảnh hưởng đến kết quả – bản lĩnh và sự phối hợp chính là chìa khóa dẫn đến thành công!",
       "credits": [
         {
           "role": "Dịch & kỹ thuật",
@@ -616,7 +616,8 @@
       "patch": {
         "type": "vita",
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcsa00014-v1.0-psv-pcsa00014.zip"
-      }
+      },
+      "changelog": []
     }
   ],
   "settings": {
@@ -637,5 +638,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-20T07:23:55.255Z"
+  "publishedAt": "2026-12-20T07:24:38.669Z"
 }
