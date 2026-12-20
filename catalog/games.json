@@ -714,6 +714,35 @@
         },
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/need-for-speed-most-wanted-v1.0-need-for-speed-most-wanted.zip"
       }
+    },
+    {
+      "id": "sendmoremen",
+      "name": "SendMoreMen",
+      "subtitle": "Chiến Thuật",
+      "platform": "PC",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/sendmoremen.png?v=2075415",
+      "version": "1.0",
+      "progress": 100,
+      "status": "Hoàn thành",
+      "engine": "",
+      "updated": "20/12/2026",
+      "added": "2026-12-20",
+      "gameVersion": "",
+      "description": "",
+      "credits": [
+        {
+          "role": "Dịch & kỹ thuật",
+          "names": "chuotiron Việt Hóa"
+        }
+      ],
+      "shots": [],
+      "patch": {
+        "type": "installer",
+        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/sendmoremen-v1.0-sendmoremen.zip"
+      },
+      "detect": {
+        "files": []
+      }
     }
   ],
   "settings": {
@@ -734,5 +763,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-20T08:46:48.802Z"
+  "publishedAt": "2026-12-20T08:53:42.037Z"
 }
