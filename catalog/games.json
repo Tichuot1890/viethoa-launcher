@@ -649,6 +649,35 @@
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcsf00465-v07.04-psv-pcsf00465.zip"
       },
       "changelog": []
+    },
+    {
+      "id": "kingdom-two-crowns",
+      "name": "Kingdom Two Crowns",
+      "subtitle": "",
+      "platform": "PC",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/kingdom-two-crowns.svg?v=1006",
+      "version": "1.4",
+      "progress": 100,
+      "status": "Hoàn thành",
+      "engine": "",
+      "updated": "20/12/2026",
+      "added": "2026-12-20",
+      "gameVersion": "",
+      "description": "",
+      "credits": [
+        {
+          "role": "Dịch & kỹ thuật",
+          "names": "chuotiron Việt Hóa"
+        }
+      ],
+      "shots": [],
+      "patch": {
+        "type": "installer",
+        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/kingdom-two-crowns-v1.4-kingdom-two-crowns.zip"
+      },
+      "detect": {
+        "files": []
+      }
     }
   ],
   "settings": {
@@ -669,5 +698,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-20T07:52:41.308Z"
+  "publishedAt": "2026-12-20T08:28:15.072Z"
 }
