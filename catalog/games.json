@@ -624,7 +624,7 @@
       "name": "Helldivers: Dive Harder ",
       "subtitle": "Hành động, Chiến Thuật",
       "platform": "PSV",
-      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcsf00465.svg?v=9058",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcsf00465.png?v=1641969",
       "version": "07.04",
       "progress": 100,
       "status": "Hoàn thành",
@@ -669,5 +669,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-20T07:46:07.975Z"
+  "publishedAt": "2026-12-20T07:46:33.682Z"
 }
