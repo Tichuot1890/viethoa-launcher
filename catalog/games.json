@@ -546,8 +546,8 @@
     },
     {
       "id": "psv-pcse00004",
-      "name": "PCSE00004",
-      "subtitle": "PSVita",
+      "name": "Ultimate Marvel vs. Capcom 3 ",
+      "subtitle": "Đối Kháng ",
       "platform": "PSV",
       "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcse00004.png?v=1506220",
       "version": "1.02",
@@ -557,8 +557,8 @@
       "updated": "20/12/2026",
       "added": "2026-12-19",
       "gameVersion": "PCSE00004 (US)",
-      "description": "Bản Việt hóa PS Vita (rePatch). Title ID: PCSE00004.",
-      "howToPlay": "Cắm Vita qua USB (VitaShell → SELECT → USB), chọn ổ rồi bấm CHÉP VÀO VITA. Launcher tự lấy file nativeArc/nativeArc.psarc gốc của game trên thẻ, chèn bản Việt hóa rồi ghi lại vào rePatch (kèm bản update). Cần thẻ trống ~2GB và vài phút. Máy cần plugin rePatch.",
+      "description": "Ultimate Marvel vs. Capcom 3 – Đại chiến hai vũ trụ\n\nUltimate Marvel vs. Capcom 3 là tựa game đối kháng đình đám, quy tụ 48 nhân vật nổi tiếng đến từ hai vũ trụ Marvel và Capcom, như Iron Man, Spider-Man, Wolverine, Ryu và Dante. Với đồ họa 3D mang phong cách truyện tranh, hiệu ứng kỹ năng mãn nhãn và nhịp độ nhanh, trò chơi mang đến những màn so tài đầy kịch tính trên PS Vita.",
+      "howToPlay": "Game sử dụng cơ chế đối kháng đồng đội 3 đấu 3, cho phép người chơi lựa chọn và kết hợp các nhân vật theo phong cách riêng. Hệ thống chuyển đổi nhân vật linh hoạt, chuỗi combo đa dạng, tuyệt kỹ Hyper Combo và cơ chế X-Factor tạo nên chiều sâu chiến thuật. Trò chơi còn cung cấp nhiều chế độ như Arcade, Versus, Training và Mission.\n\nKhi hai vũ trụ huyền thoại hội tụ, hãy tập hợp đội hình yêu thích và khẳng định vị thế nhà vô địch của riêng mình!",
       "credits": [
         {
           "role": "Dịch & kỹ thuật",
@@ -585,7 +585,8 @@
           ]
         },
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcse00004-v1.02-psv-pcse00004.zip"
-      }
+      },
+      "changelog": []
     },
     {
       "id": "psv-pcse00004-2",
@@ -649,5 +650,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-20T07:08:09.588Z"
+  "publishedAt": "2026-12-20T07:09:13.151Z"
 }
