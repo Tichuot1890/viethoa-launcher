@@ -686,7 +686,7 @@
       "name": "Need For Speed - Most Wanted",
       "subtitle": "Đua Xe",
       "platform": "PSP",
-      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/need-for-speed-most-wanted.png?v=2075415",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/need-for-speed-most-wanted.png?v=1805292",
       "version": "1.0",
       "progress": 100,
       "status": "Hoàn thành",
@@ -767,5 +767,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-20T08:59:54.960Z"
+  "publishedAt": "2026-12-20T09:00:32.813Z"
 }
