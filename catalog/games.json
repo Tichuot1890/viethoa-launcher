@@ -782,7 +782,7 @@
     {
       "id": "psv-pcse00064",
       "name": "Plants vs. Zombies",
-      "subtitle": "PSVita",
+      "subtitle": "Chiến thuật, thủ thành, giải đố, Casual.",
       "platform": "PSV",
       "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcse00064.png?v=1881921",
       "version": "1.0",
@@ -792,8 +792,8 @@
       "updated": "22/12/2026",
       "added": "2026-12-22",
       "gameVersion": "PCSE00064 (US)",
-      "description": "Bản Việt hóa PS Vita (rePatch). Title ID: PCSE00064.",
-      "howToPlay": "Cắm Vita qua USB (VitaShell → SELECT → USB), chọn ổ rồi bấm CHÉP VÀO VITA. Máy cần có plugin rePatch.",
+      "description": "Plants vs. Zombies – Đại chiến khu vườn\n\nPlants vs. Zombies là tựa game chiến thuật thủ thành kinh điển do PopCap Games phát triển. Người chơi có nhiệm vụ bảo vệ ngôi nhà trước những đợt tấn công của đội quân zombie bằng các loài thực vật sở hữu khả năng đặc biệt.\n\nVới đồ họa hoạt hình vui nhộn, âm nhạc bắt tai và hệ thống nhân vật đầy sáng tạo, trò chơi mang đến trải nghiệm giải trí hấp dẫn, dễ làm quen nhưng không kém phần thử thách.",
+      "howToPlay": "Người chơi thu thập ánh nắng để trồng cây, bố trí đội hình phòng thủ và ngăn chặn zombie tiến vào nhà. Game sở hữu 49 loại thực vật, 26 loại zombie cùng nhiều bối cảnh khác nhau như sân vườn ban ngày, ban đêm, hồ bơi và mái nhà. Ngoài chế độ Phiêu lưu, trò chơi còn có Mini-games, Giải đố, Sinh tồn và Vườn Thiền (Zen Garden).\n\nMột khu vườn nhỏ, những chiến binh thực vật đáng yêu và vô số thử thách bất ngờ – hãy dùng trí tuệ để bảo vệ ngôi nhà của bạn!",
       "credits": [
         {
           "role": "Dịch & kỹ thuật",
@@ -807,7 +807,8 @@
       "patch": {
         "type": "vita",
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcse00064-v1.0-psv-pcse00064.zip"
-      }
+      },
+      "changelog": []
     }
   ],
   "settings": {
@@ -828,5 +829,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-22T11:43:45.416Z"
+  "publishedAt": "2026-12-22T11:44:44.394Z"
 }
