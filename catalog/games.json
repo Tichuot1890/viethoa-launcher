@@ -747,6 +747,36 @@
       },
       "howToPlay": "Người chơi có thể tạo đội quân riêng, tùy chỉnh nhân vật, thiết kế bản đồ và quan sát các trận đấu mô phỏng. Game sở hữu nhiều chế độ như trận đấu tùy chỉnh, giải đấu, kịch bản lịch sử và chơi phối hợp cùng bạn bè. Bản cập nhật mới còn hỗ trợ thử nghiệm quy mô lên đến 3.000 binh sĩ trong chế độ chơi đơn.\n\nKhông giới hạn thời đại, không giới hạn trí tưởng tượng – mỗi trận đấu là một kịch bản hoàn toàn khác biệt!\n\nLưu ý: Game đang trong giai đoạn Early Access và có tùy chọn tắt hiệu ứng bạo lực đồ họa.",
       "changelog": []
+    },
+    {
+      "id": "psv-pcsa00007",
+      "name": "Hustle Kings",
+      "subtitle": "PSVita",
+      "platform": "PSV",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcsa00007.png?v=1395839",
+      "version": "1.01",
+      "progress": 100,
+      "status": "Hoàn thành",
+      "engine": "PS Vita rePatch",
+      "updated": "22/12/2026",
+      "added": "2026-12-22",
+      "gameVersion": "PCSA00007 (US)",
+      "description": "Bản Việt hóa PS Vita (rePatch). Title ID: PCSA00007.",
+      "howToPlay": "Cắm Vita qua USB (VitaShell → SELECT → USB), chọn ổ rồi bấm CHÉP VÀO VITA. Máy cần có plugin rePatch.",
+      "credits": [
+        {
+          "role": "Dịch & kỹ thuật",
+          "names": "chuotiron Việt Hóa"
+        }
+      ],
+      "shots": [],
+      "vita": {
+        "titleId": "PCSA00007"
+      },
+      "patch": {
+        "type": "vita",
+        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcsa00007-v1.01-psv-pcsa00007.zip"
+      }
     }
   ],
   "settings": {
@@ -767,5 +797,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-20T09:00:32.813Z"
+  "publishedAt": "2026-12-22T11:37:14.746Z"
 }
