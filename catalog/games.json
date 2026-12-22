@@ -751,7 +751,7 @@
     {
       "id": "psv-pcsa00007",
       "name": "Hustle Kings",
-      "subtitle": "PSVita",
+      "subtitle": "Thể thao, mô phỏng bida",
       "platform": "PSV",
       "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcsa00007.png?v=1395839",
       "version": "1.01",
@@ -761,8 +761,8 @@
       "updated": "22/12/2026",
       "added": "2026-12-22",
       "gameVersion": "PCSA00007 (US)",
-      "description": "Bản Việt hóa PS Vita (rePatch). Title ID: PCSA00007.",
-      "howToPlay": "Cắm Vita qua USB (VitaShell → SELECT → USB), chọn ổ rồi bấm CHÉP VÀO VITA. Máy cần có plugin rePatch.",
+      "description": "Hustle Kings – Đỉnh cao nghệ thuật bida\n\nHustle Kings là tựa game mô phỏng bida do VooFoo Studios phát triển, mang đến trải nghiệm thi đấu chân thực với đồ họa 3D sắc nét, hiệu ứng ánh sáng đẹp mắt và hệ thống vật lý chính xác. Trò chơi tái hiện không gian của những câu lạc bộ bida chuyên nghiệp, nơi kỹ năng, sự tập trung và khả năng tính toán quyết định chiến thắng.",
+      "howToPlay": "Người chơi điều chỉnh góc đánh, lực đánh và độ xoáy của bi để thực hiện những đường cơ chính xác. Game cung cấp nhiều thể thức thi đấu như bida 8 bi, 9 bi và các thử thách kỹ thuật. Hệ thống đối thủ AI với nhiều cấp độ khó cùng chế độ sự nghiệp giúp người chơi từng bước nâng cao kỹ năng.\n\nKhông chỉ là những cú đánh đẹp mắt, bida còn là nghệ thuật của sự chính xác và tư duy – hãy khẳng định đẳng cấp của một tay cơ thực thụ!",
       "credits": [
         {
           "role": "Dịch & kỹ thuật",
@@ -776,7 +776,8 @@
       "patch": {
         "type": "vita",
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcsa00007-v1.01-psv-pcsa00007.zip"
-      }
+      },
+      "changelog": []
     }
   ],
   "settings": {
@@ -797,5 +798,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-22T11:37:14.746Z"
+  "publishedAt": "2026-12-22T11:38:08.694Z"
 }
