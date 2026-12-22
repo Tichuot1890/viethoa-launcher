@@ -813,7 +813,7 @@
     {
       "id": "psv-pcsa00069",
       "name": "PlayStation All-Stars Battle Royale",
-      "subtitle": "PSVita",
+      "subtitle": "Hành động, đối kháng, nhiều người chơi",
       "platform": "PSV",
       "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcsa00069.png?v=2027893",
       "version": "1.12",
@@ -823,8 +823,8 @@
       "updated": "22/12/2026",
       "added": "2026-12-22",
       "gameVersion": "PCSA00069 (US)",
-      "description": "Bản Việt hóa PS Vita (rePatch). Title ID: PCSA00069.",
-      "howToPlay": "Cắm Vita qua USB (VitaShell → SELECT → USB), chọn ổ rồi bấm CHÉP VÀO VITA. Máy cần có plugin rePatch.",
+      "description": "PlayStation All-Stars Battle Royale – Đại hội anh hùng PlayStation\n\nPlayStation All-Stars Battle Royale là tựa game đối kháng quy tụ những nhân vật huyền thoại đến từ các thương hiệu game nổi tiếng như Kratos, Nathan Drake, Dante, Ratchet và Sackboy. Trò chơi đưa các nhân vật thuộc nhiều thế giới khác nhau vào cùng một đấu trường đầy màu sắc và bất ngờ.\n\nVới đồ họa 3D đẹp mắt, hiệu ứng kỹ năng ấn tượng và những đấu trường biến đổi linh hoạt, đây là một màn hội tụ đặc sắc của các biểu tượng PlayStation trên PS Vita.",
+      "howToPlay": "Người chơi lựa chọn nhân vật yêu thích và tham gia các trận đối kháng tối đa 4 người. Mỗi nhân vật sở hữu bộ kỹ năng riêng, có thể tích lũy năng lượng AP để kích hoạt tuyệt kỹ Super Attack với ba cấp độ sức mạnh. Game cung cấp nhiều chế độ như Arcade, Luyện tập, Thử thách và Đối kháng.\n\nKhi những huyền thoại PlayStation cùng hội tụ, ai sẽ trở thành nhà vô địch tối thượng? Hãy để kỹ năng của bạn quyết định!",
       "credits": [
         {
           "role": "Dịch & kỹ thuật",
@@ -838,7 +838,8 @@
       "patch": {
         "type": "vita",
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcsa00069-v1.12-psv-pcsa00069.zip"
-      }
+      },
+      "changelog": []
     }
   ],
   "settings": {
@@ -859,5 +860,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-22T12:13:02.006Z"
+  "publishedAt": "2026-12-22T12:14:37.011Z"
 }
