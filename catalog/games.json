@@ -902,7 +902,7 @@
       "updated": "22/12/2026",
       "added": "2026-12-22",
       "gameVersion": "",
-      "description": "",
+      "description": "Slavlands: Tribes at War – Huyền thoại các bộ tộc Slav\nThể loại: Chiến thuật thời gian thực (RTS), xây dựng thành phố, quản lý kinh tế, mô phỏng, lịch sử trung cổ.\n\nSlavlands: Tribes at War là tựa game chiến thuật thời gian thực do SAD Games Studio phát triển, lấy bối cảnh vùng đất của người Slav vào thế kỷ IX–X. Người chơi lựa chọn một trong ba anh em Lech, Czech hoặc Rus, xây dựng khu định cư và phát triển bộ tộc trên bản đồ rộng lớn gồm 68 vùng lãnh thổ.\n\nVới đồ họa Pixel Art mang đậm phong cách RTS thập niên 90, kết hợp hệ thống kinh tế, thời tiết, mùa vụ và tín ngưỡng có chiều sâu, trò chơi mang đến trải nghiệm chiến thuật cổ điển đầy hoài niệm.",
       "requirements": "Yêu cầu: Slavlands: Tribes at War. Ngôn ngữ máy: English.",
       "credits": [
         {
@@ -921,7 +921,9 @@
         "files": [
           "Grod.exe"
         ]
-      }
+      },
+      "howToPlay": "Người chơi xây dựng làng mạc, khai thác tài nguyên, phát triển nông nghiệp, giao thương, quản lý dân cư và mở rộng lãnh thổ. Game cung cấp nhiều chế độ như Chiến dịch, Giao tranh (Skirmish), Công thành (Siege), chơi nhiều người và công cụ thiết kế bản đồ riêng.\n\nTừ một ngôi làng nhỏ bé đến một vương quốc hùng mạnh – hãy dùng trí tuệ và tài quản lý để viết nên trang sử huy hoàng của dân tộc Slav!",
+      "changelog": []
     }
   ],
   "settings": {
@@ -942,5 +944,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-22T13:41:01.344Z"
+  "publishedAt": "2026-12-22T13:42:13.461Z"
 }
