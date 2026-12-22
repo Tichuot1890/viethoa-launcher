@@ -844,9 +844,9 @@
     {
       "id": "psv-pcse00269",
       "name": "Batman: Arkham Origins Blackgate",
-      "subtitle": "PSVita",
+      "subtitle": "Hành động, phiêu lưu, Metroidvania, giải đố, siêu anh hùng.",
       "platform": "PSV",
-      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcse00269.png?v=1973950",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcse00269.png?v=1931827",
       "version": "1.0",
       "progress": 100,
       "status": "Hoàn thành",
@@ -854,8 +854,8 @@
       "updated": "22/12/2026",
       "added": "2026-12-22",
       "gameVersion": "PCSE00269 (US)",
-      "description": "Bản Việt hóa PS Vita. Title ID: PCSE00269.",
-      "howToPlay": "Cắm Vita qua USB (VitaShell → SELECT → USB), chọn ổ rồi bấm CHÉP VÀO VITA. Launcher tự lấy file ozzy.psp2arc gốc từ game trên Vita của bạn, áp bản vá rồi chép vào rePatch. Máy cần có plugin rePatch.\n\nLưu ý: game phải ở bản giải mã (đọc được file gốc). Nếu máy báo không đọc được file gốc thì chép file ozzy.psp2arc gốc (bản giải mã) ra thẻ rồi thử lại.",
+      "description": "Batman: Arkham Origins Blackgate – Hiệp sĩ bóng đêm trở lại\n\nBatman: Arkham Origins Blackgate là tựa game hành động phiêu lưu 2.5D do Armature Studio phát triển, lấy bối cảnh ba tháng sau sự kiện Arkham Origins. Người chơi vào vai Batman, tiến vào nhà tù Blackgate để lập lại trật tự sau khi Joker, Penguin và Black Mask chiếm quyền kiểm soát nơi đây.\n\nVới đồ họa mang đậm phong cách truyện tranh DC, bầu không khí u tối và cốt truyện đầy bí ẩn, trò chơi tái hiện sức hấp dẫn của dòng game Batman: Arkham trên PS Vita.",
+      "howToPlay": "Game kết hợp hệ thống chiến đấu Freeflow đặc trưng với cơ chế khám phá bản đồ theo phong cách Metroidvania. Người chơi sử dụng các thiết bị công nghệ của Batman, chế độ thám tử (Detective Mode), giải đố, thu thập vật phẩm và mở khóa những khu vực mới. Thứ tự đối đầu với các trùm còn ảnh hưởng đến diễn biến và kết thúc của trò chơi.\n\nKhi bóng tối bao trùm Blackgate, công lý chỉ còn trông cậy vào một người – Hiệp sĩ bóng đêm của Gotham!",
       "credits": [
         {
           "role": "Dịch & kỹ thuật",
@@ -887,7 +887,8 @@
           ]
         },
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcse00269-v1.0-psv-pcse00269.zip"
-      }
+      },
+      "changelog": []
     },
     {
       "id": "slavlands-tribes-at-war",
@@ -944,5 +945,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-22T13:42:13.461Z"
+  "publishedAt": "2026-12-22T13:44:18.204Z"
 }
