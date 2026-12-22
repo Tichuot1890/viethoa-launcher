@@ -888,6 +888,40 @@
         },
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcse00269-v1.0-psv-pcse00269.zip"
       }
+    },
+    {
+      "id": "slavlands-tribes-at-war",
+      "name": "Slavlands: Tribes at War",
+      "subtitle": "Chiến thuật thời gian thực",
+      "platform": "PC",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/slavlands-tribes-at-war.png?v=1931827",
+      "version": "1.0",
+      "progress": 100,
+      "status": "Hoàn thành",
+      "engine": "",
+      "updated": "22/12/2026",
+      "added": "2026-12-22",
+      "gameVersion": "",
+      "description": "",
+      "requirements": "Yêu cầu: Slavlands: Tribes at War. Ngôn ngữ máy: English.",
+      "credits": [
+        {
+          "role": "Dịch & kỹ thuật",
+          "names": "chuotiron Việt Hóa"
+        }
+      ],
+      "shots": [],
+      "patch": {
+        "type": "files",
+        "installSubdir": "resources/app",
+        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/slavlands-tribes-at-war-v1.0-slavlands-tribes-at-war.zip"
+      },
+      "exe": "Grod.exe",
+      "detect": {
+        "files": [
+          "Grod.exe"
+        ]
+      }
     }
   ],
   "settings": {
@@ -908,5 +942,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-22T13:26:53.110Z"
+  "publishedAt": "2026-12-22T13:41:01.344Z"
 }
