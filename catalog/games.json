@@ -840,6 +840,54 @@
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcsa00069-v1.12-psv-pcsa00069.zip"
       },
       "changelog": []
+    },
+    {
+      "id": "psv-pcse00269",
+      "name": "Batman: Arkham Origins Blackgate",
+      "subtitle": "PSVita",
+      "platform": "PSV",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcse00269.png?v=1973950",
+      "version": "1.0",
+      "progress": 100,
+      "status": "Hoàn thành",
+      "engine": "PS Vita rePatch",
+      "updated": "22/12/2026",
+      "added": "2026-12-22",
+      "gameVersion": "PCSE00269 (US)",
+      "description": "Bản Việt hóa PS Vita. Title ID: PCSE00269.",
+      "howToPlay": "Cắm Vita qua USB (VitaShell → SELECT → USB), chọn ổ rồi bấm CHÉP VÀO VITA. Launcher tự lấy file ozzy.psp2arc gốc từ game trên Vita của bạn, áp bản vá rồi chép vào rePatch. Máy cần có plugin rePatch.\n\nLưu ý: game phải ở bản giải mã (đọc được file gốc). Nếu máy báo không đọc được file gốc thì chép file ozzy.psp2arc gốc (bản giải mã) ra thẻ rồi thử lại.",
+      "credits": [
+        {
+          "role": "Dịch & kỹ thuật",
+          "names": "chuotiron Việt Hóa"
+        }
+      ],
+      "shots": [],
+      "requirements": "Yêu cầu: Batman: Arkham Origins Blackgate US (PCSE00269) + plugin rePatch reDux0. Ngôn ngữ máy: English.",
+      "vita": {
+        "titleId": "PCSE00269"
+      },
+      "patch": {
+        "type": "vita",
+        "build": {
+          "kind": "xdelta",
+          "source": "ozzy.psp2arc",
+          "xdelta": "psv-pcse00269.xdelta",
+          "sourceSize": 1247618094
+        },
+        "verify": {
+          "label": "PCSE00269 (US)",
+          "mode": "strict",
+          "files": [
+            {
+              "name": "ozzy.psp2arc",
+              "size": 1247618094,
+              "sha256": "51EB53AEC5E996C2DDD359E528D6039D887ACE71B44BD6BAC09D930314EC9F72"
+            }
+          ]
+        },
+        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcse00269-v1.0-psv-pcse00269.zip"
+      }
     }
   ],
   "settings": {
@@ -860,5 +908,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-22T12:14:37.011Z"
+  "publishedAt": "2026-12-22T13:26:53.110Z"
 }
