@@ -967,7 +967,7 @@
       "name": "Ancient Wars: Sparta Definitive Edition",
       "subtitle": "Chiến Thuật ",
       "platform": "PC",
-      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/ancient-wars-sparta-definitive-edition.svg?v=1121",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/ancient-wars-sparta-definitive-edition.png?v=2211873",
       "version": "1.0",
       "progress": 100,
       "status": "Hoàn thành",
@@ -975,7 +975,7 @@
       "updated": "23/12/2026",
       "added": "2026-12-23",
       "gameVersion": "",
-      "description": "",
+      "description": "Ancient Wars: Sparta – Definitive Edition – Hào khí chiến binh Sparta\nThể loại: Chiến thuật thời gian thực (RTS), xây dựng căn cứ, quản lý kinh tế, lịch sử cổ đại.\n\nAncient Wars: Sparta – Definitive Edition là phiên bản nâng cấp của tựa game chiến thuật cổ điển Ancient Wars: Sparta, tái hiện thời kỳ hưng thịnh của các nền văn minh cổ đại như Sparta, Ba Tư và Ai Cập.\n\nVới đồ họa được cải tiến, hệ thống kinh tế có chiều sâu và những trận chiến quy mô lớn, trò chơi mang đến trải nghiệm RTS đậm chất cổ điển, kết hợp giữa quản lý tài nguyên, phát triển nền văn minh và khám phá lịch sử.",
       "requirements": "Yêu cầu: Ancient Wars: Sparta Definitive Edition. Ngôn ngữ máy: English.",
       "credits": [
         {
@@ -990,7 +990,9 @@
       },
       "detect": {
         "files": []
-      }
+      },
+      "howToPlay": "Người chơi xây dựng căn cứ, khai thác tài nguyên, nghiên cứu công nghệ và phát triển quân đội. Điểm nổi bật của game là hệ thống tùy chỉnh đơn vị linh hoạt, cơ chế vật lý và sự tương tác với môi trường. Các chế độ chiến dịch và giao tranh mang đến nhiều thử thách với những nền văn minh có đặc điểm riêng biệt.\n\nTừ những khu định cư nhỏ bé đến những đế chế hùng mạnh – hãy thể hiện tài thao lược và viết nên trang sử của riêng mình trong thế giới cổ đại!",
+      "changelog": []
     }
   ],
   "settings": {
@@ -1011,5 +1013,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-23T07:14:08.750Z"
+  "publishedAt": "2026-12-23T09:19:58.674Z"
 }
