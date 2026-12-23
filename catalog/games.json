@@ -925,6 +925,40 @@
       },
       "howToPlay": "Người chơi xây dựng làng mạc, khai thác tài nguyên, phát triển nông nghiệp, giao thương, quản lý dân cư và mở rộng lãnh thổ. Game cung cấp nhiều chế độ như Chiến dịch, Giao tranh (Skirmish), Công thành (Siege), chơi nhiều người và công cụ thiết kế bản đồ riêng.\n\nTừ một ngôi làng nhỏ bé đến một vương quốc hùng mạnh – hãy dùng trí tuệ và tài quản lý để viết nên trang sử huy hoàng của dân tộc Slav!",
       "changelog": []
+    },
+    {
+      "id": "blood-of-rome",
+      "name": "Blood of Rome",
+      "subtitle": "Hành động, chiến thuật, nhập vai, sinh tồn",
+      "platform": "PC",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/blood-of-rome.png?v=1860027",
+      "version": "1.0",
+      "progress": 100,
+      "status": "Hoàn thành",
+      "engine": "",
+      "updated": "23/12/2026",
+      "added": "2026-12-23",
+      "gameVersion": "",
+      "description": "",
+      "requirements": "Yêu cầu: Blood of Rome. Ngôn ngữ máy: English.",
+      "credits": [
+        {
+          "role": "Dịch & kỹ thuật",
+          "names": "chuotiron Việt Hóa"
+        }
+      ],
+      "shots": [],
+      "patch": {
+        "type": "files",
+        "installSubdir": "BloodOfRome/Content/Paks",
+        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/blood-of-rome-v1.0-blood-of-rome.zip"
+      },
+      "exe": "BloodOfRome.exe",
+      "detect": {
+        "files": [
+          "BloodOfRome.exe"
+        ]
+      }
     }
   ],
   "settings": {
@@ -945,5 +979,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-22T13:44:18.204Z"
+  "publishedAt": "2026-12-23T05:08:11.104Z"
 }
