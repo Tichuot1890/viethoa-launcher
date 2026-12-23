@@ -1039,7 +1039,7 @@
       "updated": "23/12/2026",
       "added": "2026-12-23",
       "gameVersion": "",
-      "description": "",
+      "description": "Moonbow – Hành trình dưới ánh trăng huyền bí\nThể loại: Nhập vai (RPG), chiến đấu tự động (Auto Battler), Idle, Roguelite, giả tưởng đen tối (Dark Fantasy).\n\nMoonbow Idle là tựa game nhập vai chiến đấu tự động do Byte & Sprite phát triển, đưa người chơi đồng hành cùng nữ cung thủ áo choàng đỏ trong hành trình khám phá thế giới huyền bí. Với đồ họa Pixel Art cổ điển, hệ thống phát triển nhân vật phong phú và những sinh vật giả tưởng độc đáo, trò chơi mang đến trải nghiệm vừa thư giãn vừa có chiều sâu.",
       "requirements": "Yêu cầu: Moonbow. Ngôn ngữ máy: English.",
       "credits": [
         {
@@ -1071,7 +1071,9 @@
         "files": [
           "MoonbowIdle.exe"
         ]
-      }
+      },
+      "howToPlay": "Nhân vật tự động chiến đấu, trong khi người chơi tập trung thu thập vàng, nâng cấp kỹ năng, sưu tầm trang bị và nuôi dưỡng thú đồng hành. Game sở hữu 3 thế giới, 630 màn chơi, 63 trùm cùng hệ thống tái sinh giúp mở khóa sức mạnh vĩnh viễn. Đặc biệt, nhân vật vẫn tiếp tục tích lũy tài nguyên ngay cả khi người chơi đã thoát game.\n\nMột nữ cung thủ, một cây cung ánh trăng và hành trình khám phá thế giới huyền bí – nơi mỗi bước tiến mở ra những khả năng mới!",
+      "changelog": []
     }
   ],
   "settings": {
@@ -1092,5 +1094,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-23T10:20:14.188Z"
+  "publishedAt": "2026-12-23T10:21:57.627Z"
 }
