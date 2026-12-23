@@ -1074,6 +1074,38 @@
       },
       "howToPlay": "Nhân vật tự động chiến đấu, trong khi người chơi tập trung thu thập vàng, nâng cấp kỹ năng, sưu tầm trang bị và nuôi dưỡng thú đồng hành. Game sở hữu 3 thế giới, 630 màn chơi, 63 trùm cùng hệ thống tái sinh giúp mở khóa sức mạnh vĩnh viễn. Đặc biệt, nhân vật vẫn tiếp tục tích lũy tài nguyên ngay cả khi người chơi đã thoát game.\n\nMột nữ cung thủ, một cây cung ánh trăng và hành trình khám phá thế giới huyền bí – nơi mỗi bước tiến mở ra những khả năng mới!",
       "changelog": []
+    },
+    {
+      "id": "psv-pcsb00041",
+      "name": "Dungeon Hunter: Alliance",
+      "subtitle": "Nhập vai hành động , Hack and Slash",
+      "platform": "PSV",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcsb00041.png?v=1913569",
+      "version": "1.0",
+      "progress": 100,
+      "status": "Hoàn thành",
+      "engine": "PS Vita rePatch",
+      "updated": "23/12/2026",
+      "added": "2026-12-23",
+      "gameVersion": "PCSB00041 (EU)",
+      "description": "Dungeon Hunter: Alliance – Huyền thoại vương quốc Gothicus\n\nThể loại: Nhập vai hành động (ARPG), Hack and Slash, khám phá hầm ngục (Dungeon Crawler), giả tưởng (Fantasy), Co-op.\n\nDungeon Hunter: Alliance là tựa game nhập vai hành động do Gameloft phát triển, mang đậm phong cách Diablo. Người chơi bước vào vương quốc Gothicus, nơi thế lực bóng tối đang bao trùm và những bí mật cổ xưa dần được hé lộ.\n\nVới đồ họa 3D đẹp mắt, thế giới giả tưởng huyền bí, hệ thống trang bị phong phú và lối chơi nhập vai cổ điển, trò chơi mang đến một chuyến phiêu lưu hấp dẫn trên PS Vita.",
+      "howToPlay": "Người chơi lựa chọn một trong ba lớp nhân vật: Chiến binh (Warrior), Pháp sư (Mage) và Đạo tặc (Rogue). Mỗi lớp sở hữu hệ thống kỹ năng và hướng phát triển riêng. Game tập trung vào khám phá hầm ngục, hoàn thành nhiệm vụ, thu thập trang bị, nâng cấp nhân vật và đối đầu với những tên trùm hùng mạnh. Trò chơi còn được thiết kế với chế độ phối hợp tối đa 4 người.\n\nBa lớp nhân vật, vô số kho báu và những hầm ngục đầy bí ẩn – hãy khám phá Gothicus và viết nên huyền thoại của riêng mình!",
+      "credits": [
+        {
+          "role": "Dịch & kỹ thuật",
+          "names": "chuotiron Việt Hóa"
+        }
+      ],
+      "shots": [],
+      "requirements": "Yêu cầu:  JP (PCSB00041) + plugin rePatch reDux0. Ngôn ngữ máy: English.",
+      "vita": {
+        "titleId": "PCSB00041"
+      },
+      "patch": {
+        "type": "vita",
+        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcsb00041-v1.0-psv-pcsb00041.zip"
+      },
+      "changelog": []
     }
   ],
   "settings": {
@@ -1094,5 +1126,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-23T15:18:34.710Z"
+  "publishedAt": "2026-12-23T15:19:04.392Z"
 }
