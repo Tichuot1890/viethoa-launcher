@@ -993,6 +993,36 @@
       },
       "howToPlay": "Người chơi xây dựng căn cứ, khai thác tài nguyên, nghiên cứu công nghệ và phát triển quân đội. Điểm nổi bật của game là hệ thống tùy chỉnh đơn vị linh hoạt, cơ chế vật lý và sự tương tác với môi trường. Các chế độ chiến dịch và giao tranh mang đến nhiều thử thách với những nền văn minh có đặc điểm riêng biệt.\n\nTừ những khu định cư nhỏ bé đến những đế chế hùng mạnh – hãy thể hiện tài thao lược và viết nên trang sử của riêng mình trong thế giới cổ đại!",
       "changelog": []
+    },
+    {
+      "id": "company-of-heroes-ai-oi-anh-hung",
+      "name": "Company of Heroes  - Đại Đội Anh Hùng",
+      "subtitle": "Chiến Thuật Thời Gian Thực",
+      "platform": "PC",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/company-of-heroes-ai-oi-anh-hung.png?v=2347529",
+      "version": "V2.7.0.0",
+      "progress": 100,
+      "status": "Hoàn thành",
+      "engine": "",
+      "updated": "23/12/2026",
+      "added": "2026-12-23",
+      "gameVersion": "",
+      "description": "",
+      "requirements": "Yêu cầu: Company of Heroes  - Đại Đội Anh Hùng. Ngôn ngữ máy: English.",
+      "credits": [
+        {
+          "role": "Dịch & kỹ thuật",
+          "names": "chuotiron Việt Hóa"
+        }
+      ],
+      "shots": [],
+      "patch": {
+        "type": "installer",
+        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/company-of-heroes-ai-oi-anh-hung-vV2.7.0.0-company-of-heroes-ai-oi-anh-hung.zip"
+      },
+      "detect": {
+        "files": []
+      }
     }
   ],
   "settings": {
@@ -1013,5 +1043,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-23T09:19:58.674Z"
+  "publishedAt": "2026-12-23T09:59:56.413Z"
 }
