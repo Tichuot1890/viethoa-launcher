@@ -939,7 +939,7 @@
       "updated": "23/12/2026",
       "added": "2026-12-23",
       "gameVersion": "",
-      "description": "",
+      "description": "Blood of Rome – Hào khí đế chế La Mã\nThể loại: Hành động, chiến thuật, nhập vai (RPG), Roguelite, sinh tồn (Survivors-like), lịch sử cổ đại.\n\nBlood of Rome là tựa game hành động kết hợp chiến thuật do Pixelatus phát triển, lấy bối cảnh thời kỳ La Mã cổ đại. Người chơi vào vai một vị tướng La Mã, trải qua hành trình từ một chỉ huy quân đoàn danh tiếng đến thân phận đấu sĩ bị phản bội, trước khi trở thành thủ lĩnh của cuộc nổi dậy chống lại Rome.\n\nVới đồ họa Pixel Art cổ điển, bối cảnh lịch sử hấp dẫn và cơ chế phát triển quân đoàn độc đáo, trò chơi mang đến sự kết hợp mới lạ giữa thể loại sinh tồn và chiến thuật.",
       "requirements": "Yêu cầu: Blood of Rome. Ngôn ngữ máy: English.",
       "credits": [
         {
@@ -958,7 +958,9 @@
         "files": [
           "BloodOfRome.exe"
         ]
-      }
+      },
+      "howToPlay": "Điểm đặc biệt của game là mỗi lần lên cấp, người chơi được bổ sung một binh sĩ mới vào quân đoàn. Hệ thống nâng cấp nhân vật, phát triển kỹ năng và mở khóa các đơn vị tạo nên sự đa dạng qua mỗi lượt chơi. Ngoài chiến dịch cốt truyện, game còn có chế độ Sandbox với nhiều nền văn minh như La Mã, Ai Cập, Hy Lạp và Gaul.\n\nTừ vinh quang đến phản bội, từ đấu trường đến cuộc nổi dậy – một hành trình đầy biến cố giữa lòng thế giới La Mã cổ đại!",
+      "changelog": []
     }
   ],
   "settings": {
@@ -979,5 +981,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-23T05:08:11.104Z"
+  "publishedAt": "2026-12-23T05:08:51.718Z"
 }
