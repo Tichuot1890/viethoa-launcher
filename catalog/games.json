@@ -1007,7 +1007,7 @@
       "updated": "23/12/2026",
       "added": "2026-12-23",
       "gameVersion": "",
-      "description": "",
+      "description": "Company of Heroes – Huyền thoại chiến trường Thế chiến II\nThể loại: Chiến thuật thời gian thực (RTS), chiến thuật quân sự, lịch sử, Thế chiến II.\n\nCompany of Heroes là tựa game chiến thuật thời gian thực kinh điển do Relic Entertainment phát triển, ra mắt năm 2006. Lấy bối cảnh Chiến tranh thế giới thứ hai, trò chơi tái hiện những chiến dịch lịch sử tại mặt trận Tây Âu, bắt đầu từ cuộc đổ bộ Normandy của quân Đồng Minh.\n\nVới đồ họa ấn tượng, âm thanh sống động, môi trường có thể phá hủy và những màn chơi đậm chất điện ảnh, Company of Heroes đã trở thành một trong những tượng đài của dòng game chiến thuật thời gian thực.",
       "requirements": "Yêu cầu: Company of Heroes  - Đại Đội Anh Hùng. Ngôn ngữ máy: English.",
       "credits": [
         {
@@ -1022,7 +1022,9 @@
       },
       "detect": {
         "files": []
-      }
+      },
+      "howToPlay": "Người chơi quản lý tài nguyên, xây dựng căn cứ, phát triển quân đội và kiểm soát các khu vực trên bản đồ. Game nổi bật với hệ thống đơn vị đa dạng, cơ chế tương tác môi trường, cây công nghệ và hệ thống học thuyết quân sự. Các chế độ Chiến dịch, Giao tranh (Skirmish) và Multiplayer mang đến chiều sâu chiến thuật cùng giá trị chơi lại cao.\n\nKhông chỉ tái hiện lịch sử, Company of Heroes còn đưa người chơi đến với những câu chuyện về lòng dũng cảm, tình đồng đội và sự khốc liệt của chiến tranh.",
+      "changelog": []
     }
   ],
   "settings": {
@@ -1043,5 +1045,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-23T09:59:56.413Z"
+  "publishedAt": "2026-12-23T10:01:21.388Z"
 }
