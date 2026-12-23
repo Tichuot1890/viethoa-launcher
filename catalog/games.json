@@ -1025,6 +1025,53 @@
       },
       "howToPlay": "Người chơi quản lý tài nguyên, xây dựng căn cứ, phát triển quân đội và kiểm soát các khu vực trên bản đồ. Game nổi bật với hệ thống đơn vị đa dạng, cơ chế tương tác môi trường, cây công nghệ và hệ thống học thuyết quân sự. Các chế độ Chiến dịch, Giao tranh (Skirmish) và Multiplayer mang đến chiều sâu chiến thuật cùng giá trị chơi lại cao.\n\nKhông chỉ tái hiện lịch sử, Company of Heroes còn đưa người chơi đến với những câu chuyện về lòng dũng cảm, tình đồng đội và sự khốc liệt của chiến tranh.",
       "changelog": []
+    },
+    {
+      "id": "moonbow",
+      "name": "Moonbow",
+      "subtitle": "Nhập vai (RPG), chiến đấu tự động",
+      "platform": "PC",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/moonbow.png?v=1656958",
+      "version": "V1.7.1",
+      "progress": 100,
+      "status": "Hoàn thành",
+      "engine": "",
+      "updated": "23/12/2026",
+      "added": "2026-12-23",
+      "gameVersion": "",
+      "description": "",
+      "requirements": "Yêu cầu: Moonbow. Ngôn ngữ máy: English.",
+      "credits": [
+        {
+          "role": "Dịch & kỹ thuật",
+          "names": "chuotiron Việt Hóa"
+        }
+      ],
+      "shots": [],
+      "patch": {
+        "type": "folderxdelta",
+        "target": "MoonbowIdle.exe",
+        "file": "moonbow.xdelta",
+        "verify": {
+          "label": "",
+          "mode": "strict",
+          "files": [
+            {
+              "name": "MoonbowIdle.exe",
+              "size": 167063904,
+              "sha256": "4D468E9D06105686CBECF483A43F3FA082E3CC8DA05BC79F02A16126B3C665EA"
+            }
+          ]
+        },
+        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/moonbow-vV1.7.1-moonbow.zip"
+      },
+      "exe": "MoonbowIdle.exe",
+      "detect": {
+        "steamAppId": "5405820",
+        "files": [
+          "MoonbowIdle.exe"
+        ]
+      }
     }
   ],
   "settings": {
@@ -1045,5 +1092,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-23T10:01:21.388Z"
+  "publishedAt": "2026-12-23T10:20:14.188Z"
 }
