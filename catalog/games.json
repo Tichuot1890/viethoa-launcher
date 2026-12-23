@@ -961,6 +961,36 @@
       },
       "howToPlay": "Điểm đặc biệt của game là mỗi lần lên cấp, người chơi được bổ sung một binh sĩ mới vào quân đoàn. Hệ thống nâng cấp nhân vật, phát triển kỹ năng và mở khóa các đơn vị tạo nên sự đa dạng qua mỗi lượt chơi. Ngoài chiến dịch cốt truyện, game còn có chế độ Sandbox với nhiều nền văn minh như La Mã, Ai Cập, Hy Lạp và Gaul.\n\nTừ vinh quang đến phản bội, từ đấu trường đến cuộc nổi dậy – một hành trình đầy biến cố giữa lòng thế giới La Mã cổ đại!",
       "changelog": []
+    },
+    {
+      "id": "ancient-wars-sparta-definitive-edition",
+      "name": "Ancient Wars: Sparta Definitive Edition",
+      "subtitle": "Chiến Thuật ",
+      "platform": "PC",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/ancient-wars-sparta-definitive-edition.svg?v=1121",
+      "version": "1.0",
+      "progress": 100,
+      "status": "Hoàn thành",
+      "engine": "",
+      "updated": "23/12/2026",
+      "added": "2026-12-23",
+      "gameVersion": "",
+      "description": "",
+      "requirements": "Yêu cầu: Ancient Wars: Sparta Definitive Edition. Ngôn ngữ máy: English.",
+      "credits": [
+        {
+          "role": "Dịch & kỹ thuật",
+          "names": "chuotiron Việt Hóa"
+        }
+      ],
+      "shots": [],
+      "patch": {
+        "type": "installer",
+        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/ancient-wars-sparta-definitive-edition-v1.0-ancient-wars-sparta-definitive-edition.zip"
+      },
+      "detect": {
+        "files": []
+      }
     }
   ],
   "settings": {
@@ -981,5 +1011,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-23T05:08:51.718Z"
+  "publishedAt": "2026-12-23T07:13:19.988Z"
 }
