@@ -562,7 +562,7 @@
       "progress": 100,
       "status": "Hoàn thành",
       "engine": "PS Vita rePatch",
-      "updated": "20/12/2026",
+      "updated": "25/12/2026",
       "added": "2026-12-19",
       "gameVersion": "PCSE00004 (US)",
       "description": "Ultimate Marvel vs. Capcom 3 – Đại chiến hai vũ trụ\n\nUltimate Marvel vs. Capcom 3 là tựa game đối kháng đình đám, quy tụ 48 nhân vật nổi tiếng đến từ hai vũ trụ Marvel và Capcom, như Iron Man, Spider-Man, Wolverine, Ryu và Dante. Với đồ họa 3D mang phong cách truyện tranh, hiệu ứng kỹ năng mãn nhãn và nhịp độ nhanh, trò chơi mang đến những màn so tài đầy kịch tính trên PS Vita.",
@@ -594,7 +594,8 @@
         },
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcse00004-v1.02-psv-pcse00004.zip"
       },
-      "changelog": []
+      "changelog": [],
+      "points": 30
     },
     {
       "id": "psv-pcsa00014",
@@ -1145,5 +1146,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-25T01:51:25.617Z"
+  "publishedAt": "2026-12-25T01:51:34.750Z"
 }
