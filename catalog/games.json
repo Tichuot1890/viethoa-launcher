@@ -1160,7 +1160,7 @@
     {
       "id": "psv-pcse00521",
       "name": "Tetris Ultimate",
-      "subtitle": "PSVita",
+      "subtitle": "Xếp Hình, Vui Nhộn",
       "platform": "PSV",
       "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcse00521.png?v=1989230",
       "version": "1.0",
@@ -1170,8 +1170,8 @@
       "updated": "25/12/2026",
       "added": "2026-12-25",
       "gameVersion": "PCSE00521 (US)",
-      "description": "Bản Việt hóa PS Vita (rePatch). Title ID: PCSE00521.",
-      "howToPlay": "Cắm Vita qua USB (VitaShell → SELECT → USB), chọn ổ rồi bấm CHÉP VÀO VITA. Máy cần có plugin rePatch.",
+      "description": "Tetris Ultimate – Huyền thoại xếp hình vượt thời gian\nThể loại: Giải đố (Puzzle), xếp hình, Arcade, Casual, Multiplayer.\n\nTetris Ultimate là phiên bản hiện đại của tựa game xếp hình kinh điển Tetris, được Ubisoft phát hành trên PS Vita. Trò chơi giữ nguyên lối chơi huyền thoại từng gắn liền với tuổi thơ của nhiều thế hệ, đồng thời bổ sung đồ họa sắc nét, hiệu ứng đẹp mắt và nhiều chế độ thử thách mới.\n\nVới cách chơi đơn giản nhưng đầy chiều sâu, Tetris Ultimate mang đến trải nghiệm giải trí hấp dẫn, giúp rèn luyện tư duy logic và khả năng phản xạ.",
+      "howToPlay": "Người chơi di chuyển và xoay các khối hình đang rơi xuống để tạo thành những hàng ngang hoàn chỉnh, ghi điểm và giải phóng không gian. Tốc độ sẽ tăng dần, đòi hỏi khả năng quan sát và sắp xếp nhanh chóng. Game cung cấp nhiều chế độ như Marathon, Endless, Sprint, Ultra, Battle và Battle Ultimate, cùng khả năng tranh tài với tối đa 4 người.\n\nBảy khối hình, vô vàn cách sắp xếp – một huyền thoại giải đố đơn giản nhưng chưa bao giờ lỗi thời!",
       "credits": [
         {
           "role": "Dịch & kỹ thuật",
@@ -1186,7 +1186,9 @@
       "patch": {
         "type": "vita",
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcse00521-v1.0-psv-pcse00521.zip"
-      }
+      },
+      "points": 50,
+      "changelog": []
     }
   ],
   "settings": {
@@ -1212,5 +1214,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-25T04:34:31.572Z"
+  "publishedAt": "2026-12-25T04:36:47.657Z"
 }
