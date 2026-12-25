@@ -531,7 +531,7 @@
       "progress": 100,
       "status": "Hoàn thành",
       "engine": "PS Vita rePatch",
-      "updated": "19/12/2026",
+      "updated": "25/12/2026",
       "added": "2026-12-19",
       "gameVersion": "PCSA00029 (US)",
       "description": "UNCHARTED: GOLDEN ABYSS – VIỆT HÓA\n\nUncharted: Golden Abyss là tựa game hành động phiêu lưu độc quyền trên PS Vita, đưa người chơi theo chân Nathan Drake trong hành trình khám phá những tàn tích cổ đại và truy tìm bí mật của một nền văn minh đã mất tại Trung Mỹ.\n\nSở hữu đồ họa ấn tượng, cốt truyện lôi cuốn, những màn hành động kịch tính cùng các câu đố khảo cổ đầy thử thách, trò chơi mang đến trải nghiệm phiêu lưu đậm chất điện ảnh ngay trên hệ máy cầm tay.\n\nVới bản Việt hóa, người chơi có thể dễ dàng hòa mình vào cốt truyện và tận hưởng trọn vẹn chuyến hành trình đầy bí ẩn này.",
@@ -550,7 +550,8 @@
         "type": "vita",
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcsa00029-v1.0-psv-pcsa00029.zip"
       },
-      "changelog": []
+      "changelog": [],
+      "points": 20
     },
     {
       "id": "psv-pcse00004",
@@ -1146,5 +1147,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-25T01:51:34.750Z"
+  "publishedAt": "2026-12-25T01:51:49.215Z"
 }
