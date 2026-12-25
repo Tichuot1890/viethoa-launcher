@@ -764,7 +764,7 @@
       "progress": 100,
       "status": "Hoàn thành",
       "engine": "PS Vita rePatch",
-      "updated": "22/12/2026",
+      "updated": "25/12/2026",
       "added": "2026-12-22",
       "gameVersion": "PCSA00007 (US)",
       "description": "Hustle Kings – Đỉnh cao nghệ thuật bida\n\nHustle Kings là tựa game mô phỏng bida do VooFoo Studios phát triển, mang đến trải nghiệm thi đấu chân thực với đồ họa 3D sắc nét, hiệu ứng ánh sáng đẹp mắt và hệ thống vật lý chính xác. Trò chơi tái hiện không gian của những câu lạc bộ bida chuyên nghiệp, nơi kỹ năng, sự tập trung và khả năng tính toán quyết định chiến thắng.",
@@ -783,7 +783,8 @@
         "type": "vita",
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcsa00007-v1.01-psv-pcsa00007.zip"
       },
-      "changelog": []
+      "changelog": [],
+      "points": 30
     },
     {
       "id": "psv-pcse00064",
@@ -1139,5 +1140,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-25T01:48:18.766Z"
+  "publishedAt": "2026-12-25T01:48:29.215Z"
 }
