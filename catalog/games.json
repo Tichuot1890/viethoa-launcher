@@ -1156,6 +1156,37 @@
       },
       "points": 10,
       "changelog": []
+    },
+    {
+      "id": "psv-pcse00521",
+      "name": "Tetris Ultimate",
+      "subtitle": "PSVita",
+      "platform": "PSV",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcse00521.png?v=1989230",
+      "version": "1.0",
+      "progress": 100,
+      "status": "Hoàn thành",
+      "engine": "PS Vita rePatch",
+      "updated": "25/12/2026",
+      "added": "2026-12-25",
+      "gameVersion": "PCSE00521 (US)",
+      "description": "Bản Việt hóa PS Vita (rePatch). Title ID: PCSE00521.",
+      "howToPlay": "Cắm Vita qua USB (VitaShell → SELECT → USB), chọn ổ rồi bấm CHÉP VÀO VITA. Máy cần có plugin rePatch.",
+      "credits": [
+        {
+          "role": "Dịch & kỹ thuật",
+          "names": "chuotiron Việt Hóa"
+        }
+      ],
+      "shots": [],
+      "requirements": "Yêu cầu:  US (PCSE00521) + plugin rePatch reDux0. Ngôn ngữ máy: English.",
+      "vita": {
+        "titleId": "PCSE00521"
+      },
+      "patch": {
+        "type": "vita",
+        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcse00521-v1.0-psv-pcse00521.zip"
+      }
     }
   ],
   "settings": {
@@ -1181,5 +1212,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-25T02:25:24.160Z"
+  "publishedAt": "2026-12-25T04:34:31.572Z"
 }
