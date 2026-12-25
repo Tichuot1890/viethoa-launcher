@@ -632,7 +632,7 @@
       "progress": 100,
       "status": "Hoàn thành",
       "engine": "PS Vita rePatch",
-      "updated": "20/12/2026",
+      "updated": "25/12/2026",
       "added": "2026-12-20",
       "gameVersion": "PCSF00465 (EU)",
       "description": "Helldivers: Dive Harder – Cuộc chiến bảo vệ thiên hà\n\nThể loại: Hành động, bắn súng góc nhìn từ trên xuống (Top-down Shooter), chiến thuật, khoa học viễn tưởng, phối hợp đồng đội (Co-op).\n\nHelldivers: Dive Harder là tựa game hành động khoa học viễn tưởng kết hợp chiến thuật do Arrowhead Game Studios phát triển. Người chơi trở thành thành viên của lực lượng Helldivers, thực hiện các nhiệm vụ trên những hành tinh xa xôi nhằm bảo vệ Siêu Trái Đất (Super Earth) trước ba thế lực ngoài hành tinh.\n\nVới bối cảnh tương lai, phong cách châm biếm độc đáo và hệ thống nhiệm vụ phong phú, trò chơi mang đến trải nghiệm hành động đầy kịch tính trên PS Vita.",
@@ -651,7 +651,8 @@
         "type": "vita",
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcsf00465-v07.04-psv-pcsf00465.zip"
       },
-      "changelog": []
+      "changelog": [],
+      "points": 30
     },
     {
       "id": "kingdom-two-crowns",
@@ -1136,5 +1137,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-25T01:44:53.717Z"
+  "publishedAt": "2026-12-25T01:47:48.635Z"
 }
