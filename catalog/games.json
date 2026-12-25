@@ -891,7 +891,7 @@
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcse00269-v1.0-psv-pcse00269.zip"
       },
       "changelog": [],
-      "points": 30
+      "points": 40
     },
     {
       "id": "slavlands-tribes-at-war",
@@ -1135,5 +1135,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-25T01:44:20.756Z"
+  "publishedAt": "2026-12-25T01:44:31.745Z"
 }
