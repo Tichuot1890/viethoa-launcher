@@ -851,7 +851,7 @@
       "progress": 100,
       "status": "Hoàn thành",
       "engine": "PS Vita rePatch",
-      "updated": "23/12/2026",
+      "updated": "25/12/2026",
       "added": "2026-12-22",
       "gameVersion": "PCSE00269 (US)",
       "description": "Batman: Arkham Origins Blackgate – Hiệp sĩ bóng đêm trở lại\n\nBatman: Arkham Origins Blackgate là tựa game hành động phiêu lưu 2.5D do Armature Studio phát triển, lấy bối cảnh ba tháng sau sự kiện Arkham Origins. Người chơi vào vai Batman, tiến vào nhà tù Blackgate để lập lại trật tự sau khi Joker, Penguin và Black Mask chiếm quyền kiểm soát nơi đây.\n\nVới đồ họa mang đậm phong cách truyện tranh DC, bầu không khí u tối và cốt truyện đầy bí ẩn, trò chơi tái hiện sức hấp dẫn của dòng game Batman: Arkham trên PS Vita.",
@@ -888,7 +888,8 @@
         },
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcse00269-v1.0-psv-pcse00269.zip"
       },
-      "changelog": []
+      "changelog": [],
+      "points": 30
     },
     {
       "id": "slavlands-tribes-at-war",
@@ -1117,14 +1118,19 @@
       "bankName": "Vietcombank",
       "accountNumber": "0071005455710",
       "accountHolder": "TRUONG THANH TU",
+      "amount": 0,
+      "rate": 0,
       "amountHint": "Donate",
       "note": "Donate",
-      "qrContent": "Donate",
+      "qrContent": "VH",
       "contact": ""
+    },
+    "license": {
+      "enabled": true
     },
     "vita": {
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-23T15:19:04.392Z"
+  "publishedAt": "2026-12-25T01:42:24.622Z"
 }
