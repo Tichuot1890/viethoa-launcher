@@ -402,7 +402,7 @@
       "progress": 100,
       "status": "Hoàn thành",
       "engine": "PS Vita rePatch",
-      "updated": "19/12/2026",
+      "updated": "25/12/2026",
       "added": "2026-12-19",
       "gameVersion": "PCSE00089 (US)",
       "description": "Need for Speed: Most Wanted – Làm chủ tốc độ\n\nNeed for Speed: Most Wanted (2012) là tựa game đua xe thế giới mở do Criterion Games phát triển, đưa người chơi đến thành phố Fairhaven rộng lớn với hàng loạt siêu xe danh tiếng. Với đồ họa ấn tượng, âm thanh động cơ sống động và những cuộc đua đầy kịch tính, trò chơi mang đến trải nghiệm tốc độ đặc sắc trên PS Vita.",
@@ -421,7 +421,8 @@
         "type": "vita",
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcse00089-v1.0-psv-pcse00089.zip"
       },
-      "changelog": []
+      "changelog": [],
+      "points": 20
     },
     {
       "id": "psv-pcse00402",
@@ -1140,5 +1141,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-25T01:48:29.215Z"
+  "publishedAt": "2026-12-25T01:50:36.360Z"
 }
