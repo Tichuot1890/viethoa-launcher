@@ -798,7 +798,7 @@
       "progress": 100,
       "status": "Hoàn thành",
       "engine": "PS Vita rePatch",
-      "updated": "22/12/2026",
+      "updated": "25/12/2026",
       "added": "2026-12-22",
       "gameVersion": "PCSE00064 (US)",
       "description": "Plants vs. Zombies – Đại chiến khu vườn\n\nPlants vs. Zombies là tựa game chiến thuật thủ thành kinh điển do PopCap Games phát triển. Người chơi có nhiệm vụ bảo vệ ngôi nhà trước những đợt tấn công của đội quân zombie bằng các loài thực vật sở hữu khả năng đặc biệt.\n\nVới đồ họa hoạt hình vui nhộn, âm nhạc bắt tai và hệ thống nhân vật đầy sáng tạo, trò chơi mang đến trải nghiệm giải trí hấp dẫn, dễ làm quen nhưng không kém phần thử thách.",
@@ -817,7 +817,8 @@
         "type": "vita",
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcse00064-v1.0-psv-pcse00064.zip"
       },
-      "changelog": []
+      "changelog": [],
+      "points": 10
     },
     {
       "id": "psv-pcsa00069",
@@ -1142,5 +1143,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-25T01:50:48.502Z"
+  "publishedAt": "2026-12-25T01:50:59.262Z"
 }
