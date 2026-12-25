@@ -466,7 +466,7 @@
       "progress": 100,
       "status": "Hoàn thành",
       "engine": "PS Vita rePatch",
-      "updated": "19/12/2026",
+      "updated": "25/12/2026",
       "added": "2026-12-19",
       "gameVersion": "PCSA00150 (US)",
       "description": "No Heroes Allowed: No Puzzles Either! – Khi phản diện trở thành nhân vật chính\n\nNo Heroes Allowed: No Puzzles Either! là tựa game giải đố kết hợp chiến thuật độc đáo trên PS Vita. Thay vì vào vai những anh hùng giải cứu thế giới, người chơi sẽ đồng hành cùng Ma Vương Badman, triệu hồi đội quân quái vật để bảo vệ thế giới bóng tối trước sự xâm nhập của các anh hùng.\n\nVới đồ họa Pixel Art cổ điển, nội dung hài hước và ý tưởng đảo ngược mô típ anh hùng truyền thống, trò chơi mang đến trải nghiệm mới lạ và đầy sáng tạo.",
@@ -485,7 +485,8 @@
         "type": "vita",
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcsa00150-v1.0-psv-pcsa00150.zip"
       },
-      "changelog": []
+      "changelog": [],
+      "points": 20
     },
     {
       "id": "psv-pcsa00147",
@@ -1141,5 +1142,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-25T01:50:36.360Z"
+  "publishedAt": "2026-12-25T01:50:48.502Z"
 }
