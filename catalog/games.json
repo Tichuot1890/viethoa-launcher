@@ -608,7 +608,7 @@
       "progress": 100,
       "status": "Hoàn thành",
       "engine": "PS Vita rePatch",
-      "updated": "20/12/2026",
+      "updated": "25/12/2026",
       "added": "2026-12-20",
       "gameVersion": "PCSA00014 (US)",
       "description": "Unit 13 – Biệt đội tinh nhuệ\n\nUnit 13 là tựa game hành động bắn súng góc nhìn thứ ba được Zipper Interactive phát triển dành riêng cho PS Vita. Người chơi vào vai thành viên của một đơn vị đặc nhiệm tinh nhuệ, thực hiện hàng loạt nhiệm vụ trong những khu vực xung đột giả tưởng trên thế giới.\n\nVới đồ họa 3D ấn tượng, bối cảnh quân sự hiện đại và hệ thống nhiệm vụ đa dạng, trò chơi mang đến trải nghiệm hành động kết hợp chiến thuật đặc sắc trên hệ máy cầm tay.",
@@ -627,7 +627,8 @@
         "type": "vita",
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcsa00014-v1.0-psv-pcsa00014.zip"
       },
-      "changelog": []
+      "changelog": [],
+      "points": 20
     },
     {
       "id": "psv-pcsf00465",
@@ -1147,5 +1148,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-25T01:51:49.215Z"
+  "publishedAt": "2026-12-25T01:51:58.818Z"
 }
