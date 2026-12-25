@@ -830,7 +830,7 @@
       "progress": 100,
       "status": "Hoàn thành",
       "engine": "PS Vita rePatch",
-      "updated": "22/12/2026",
+      "updated": "25/12/2026",
       "added": "2026-12-22",
       "gameVersion": "PCSA00069 (US)",
       "description": "PlayStation All-Stars Battle Royale – Đại hội anh hùng PlayStation\n\nPlayStation All-Stars Battle Royale là tựa game đối kháng quy tụ những nhân vật huyền thoại đến từ các thương hiệu game nổi tiếng như Kratos, Nathan Drake, Dante, Ratchet và Sackboy. Trò chơi đưa các nhân vật thuộc nhiều thế giới khác nhau vào cùng một đấu trường đầy màu sắc và bất ngờ.\n\nVới đồ họa 3D đẹp mắt, hiệu ứng kỹ năng ấn tượng và những đấu trường biến đổi linh hoạt, đây là một màn hội tụ đặc sắc của các biểu tượng PlayStation trên PS Vita.",
@@ -849,7 +849,8 @@
         "type": "vita",
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcsa00069-v1.12-psv-pcsa00069.zip"
       },
-      "changelog": []
+      "changelog": [],
+      "points": 40
     },
     {
       "id": "psv-pcse00269",
@@ -1143,5 +1144,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-25T01:50:59.262Z"
+  "publishedAt": "2026-12-25T01:51:11.164Z"
 }
