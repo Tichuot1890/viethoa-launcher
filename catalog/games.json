@@ -1087,7 +1087,7 @@
       "progress": 100,
       "status": "Hoàn thành",
       "engine": "PS Vita rePatch",
-      "updated": "23/12/2026",
+      "updated": "25/12/2026",
       "added": "2026-12-23",
       "gameVersion": "PCSB00041 (EU)",
       "description": "Dungeon Hunter: Alliance – Huyền thoại vương quốc Gothicus\n\nThể loại: Nhập vai hành động (ARPG), Hack and Slash, khám phá hầm ngục (Dungeon Crawler), giả tưởng (Fantasy), Co-op.\n\nDungeon Hunter: Alliance là tựa game nhập vai hành động do Gameloft phát triển, mang đậm phong cách Diablo. Người chơi bước vào vương quốc Gothicus, nơi thế lực bóng tối đang bao trùm và những bí mật cổ xưa dần được hé lộ.\n\nVới đồ họa 3D đẹp mắt, thế giới giả tưởng huyền bí, hệ thống trang bị phong phú và lối chơi nhập vai cổ điển, trò chơi mang đến một chuyến phiêu lưu hấp dẫn trên PS Vita.",
@@ -1107,7 +1107,8 @@
         "type": "vita",
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcsb00041-v1.0-psv-pcsb00041.zip"
       },
-      "changelog": []
+      "changelog": [],
+      "points": 20
     }
   ],
   "settings": {
@@ -1133,5 +1134,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-25T01:42:39.634Z"
+  "publishedAt": "2026-12-25T01:42:50.005Z"
 }
