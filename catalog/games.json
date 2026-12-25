@@ -1123,6 +1123,37 @@
       },
       "changelog": [],
       "points": 20
+    },
+    {
+      "id": "psv-pcse00047",
+      "name": "SunFlowers",
+      "subtitle": "PSVita",
+      "platform": "PSV",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcse00047.png?v=1621550",
+      "version": "1.0",
+      "progress": 100,
+      "status": "Hoàn thành",
+      "engine": "PS Vita rePatch",
+      "updated": "25/12/2026",
+      "added": "2026-12-25",
+      "gameVersion": "PCSE00047 (US)",
+      "description": "Bản Việt hóa PS Vita (rePatch). Title ID: PCSE00047.",
+      "howToPlay": "Cắm Vita qua USB (VitaShell → SELECT → USB), chọn ổ rồi bấm CHÉP VÀO VITA. Máy cần có plugin rePatch.",
+      "credits": [
+        {
+          "role": "Dịch & kỹ thuật",
+          "names": "chuotiron Việt Hóa"
+        }
+      ],
+      "shots": [],
+      "requirements": "Yêu cầu:  US (PCSE00047) + plugin rePatch reDux0. Ngôn ngữ máy: English.",
+      "vita": {
+        "titleId": "PCSE00047"
+      },
+      "patch": {
+        "type": "vita",
+        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcse00047-v1.0-psv-pcse00047.zip"
+      }
     }
   ],
   "settings": {
@@ -1148,5 +1179,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-25T01:51:58.818Z"
+  "publishedAt": "2026-12-25T02:18:41.235Z"
 }
