@@ -1127,7 +1127,7 @@
     {
       "id": "psv-pcse00047",
       "name": "SunFlowers",
-      "subtitle": "PSVita",
+      "subtitle": "Vui Nhộn",
       "platform": "PSV",
       "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcse00047.png?v=1621550",
       "version": "1.0",
@@ -1137,8 +1137,8 @@
       "updated": "25/12/2026",
       "added": "2026-12-25",
       "gameVersion": "PCSE00047 (US)",
-      "description": "Bản Việt hóa PS Vita (rePatch). Title ID: PCSE00047.",
-      "howToPlay": "Cắm Vita qua USB (VitaShell → SELECT → USB), chọn ổ rồi bấm CHÉP VÀO VITA. Máy cần có plugin rePatch.",
+      "description": "SunFlowers – Gieo ánh nắng, ươm sắc hoa\nThể loại: Giải đố (Puzzle), Arcade, Casual, mô phỏng chăm sóc hoa.\n\nSunFlowers là tựa game giải đố nhẹ nhàng do The Game Atelier phát triển dành cho PS Vita. Người chơi hóa thân thành mặt trời vui vẻ, mang ánh sáng và sự sống đến những bông hoa nhỏ bé, tạo nên một khu vườn rực rỡ sắc màu.\n\nVới đồ họa hoạt hình đáng yêu, âm nhạc vui tươi và lối chơi sáng tạo, trò chơi mang đến những phút giây thư giãn, phù hợp với mọi lứa tuổi.",
+      "howToPlay": "Người chơi điều khiển mặt trời, chiếu những tia nắng xuyên qua các đám mây để tạo thành giọt mưa nuôi dưỡng hoa. Cần khéo léo điều chỉnh hướng chiếu sáng, tránh làm hoa bị cháy và vượt qua những thử thách ngày càng khó. Game còn sở hữu hàng trăm loài hoa độc đáo để khám phá và sưu tầm.\n\nMột chút ánh nắng, một chút yêu thương – hãy biến khu vườn nhỏ bé thành thiên đường ngập tràn sắc hoa!",
       "credits": [
         {
           "role": "Dịch & kỹ thuật",
@@ -1153,7 +1153,9 @@
       "patch": {
         "type": "vita",
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcse00047-v1.0-psv-pcse00047.zip"
-      }
+      },
+      "points": 10,
+      "changelog": []
     }
   ],
   "settings": {
@@ -1179,5 +1181,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-25T02:18:41.235Z"
+  "publishedAt": "2026-12-25T02:25:24.160Z"
 }
