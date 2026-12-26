@@ -1189,6 +1189,54 @@
       },
       "points": 50,
       "changelog": []
+    },
+    {
+      "id": "psv-pcse00790",
+      "name": "Bastion",
+      "subtitle": "PSVita",
+      "platform": "PSV",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcse00790.png?v=1834865",
+      "version": "1.0",
+      "progress": 100,
+      "status": "Hoàn thành",
+      "engine": "PS Vita rePatch",
+      "updated": "26/12/2026",
+      "added": "2026-12-26",
+      "gameVersion": "PCSE00790 (US)",
+      "description": "Bản Việt hóa PS Vita. Title ID: PCSE00790.",
+      "howToPlay": "Cắm Vita qua USB (VitaShell → SELECT → USB), chọn ổ rồi bấm CHÉP VÀO VITA. Launcher tự lấy file data.arc gốc từ game trên Vita của bạn, áp bản vá rồi chép vào rePatch. Máy cần có plugin rePatch.\n\nLưu ý: game phải ở bản giải mã (đọc được file gốc). Nếu máy báo không đọc được file gốc thì chép file data.arc gốc (bản giải mã) ra thẻ rồi thử lại.",
+      "credits": [
+        {
+          "role": "Dịch & kỹ thuật",
+          "names": "chuotiron Việt Hóa"
+        }
+      ],
+      "shots": [],
+      "requirements": "Yêu cầu: Bastion US (PCSE00790) + plugin rePatch reDux0. Ngôn ngữ máy: English.",
+      "vita": {
+        "titleId": "PCSE00790"
+      },
+      "patch": {
+        "type": "vita",
+        "build": {
+          "kind": "xdelta",
+          "source": "data.arc",
+          "xdelta": "psv-pcse00790.xdelta",
+          "sourceSize": 986010131
+        },
+        "verify": {
+          "label": "PCSE00790 (US)",
+          "mode": "strict",
+          "files": [
+            {
+              "name": "data.arc",
+              "size": 986010131,
+              "sha256": "968E01DB44B7D769029CF6751DACEE31C3FE9641A6E91C5F9FA2055E7B394F2D"
+            }
+          ]
+        },
+        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcse00790-v1.0-psv-pcse00790.zip"
+      }
     }
   ],
   "settings": {
@@ -1214,5 +1262,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-26T05:33:54.708Z"
+  "publishedAt": "2026-12-26T05:49:12.154Z"
 }
