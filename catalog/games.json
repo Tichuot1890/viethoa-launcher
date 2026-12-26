@@ -1193,7 +1193,7 @@
     {
       "id": "psv-pcse00790",
       "name": "Bastion",
-      "subtitle": "PSVita",
+      "subtitle": "Nhập vai hành động, phiêu lưu, Hack and Slash",
       "platform": "PSV",
       "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcse00790.png?v=1834865",
       "version": "1.0",
@@ -1203,7 +1203,7 @@
       "updated": "26/12/2026",
       "added": "2026-12-26",
       "gameVersion": "PCSE00790 (US)",
-      "description": "Bản Việt hóa PS Vita. Title ID: PCSE00790.",
+      "description": "Bastion – Hành trình tái sinh thế giới đổ nát\nThể loại: Nhập vai hành động (ARPG), phiêu lưu, Hack and Slash, giả tưởng (Fantasy).\n\nBastion là tựa game nhập vai hành động nổi tiếng do Supergiant Games phát triển. Người chơi hóa thân thành The Kid, một chàng trai sống sót sau thảm họa bí ẩn mang tên Calamity, bắt đầu hành trình khám phá và khôi phục thế giới đã sụp đổ.\n\nVới đồ họa vẽ tay tuyệt đẹp, âm nhạc giàu cảm xúc và hệ thống lời dẫn chuyện thay đổi theo hành động của nhân vật, Bastion mang đến một chuyến phiêu lưu đầy nghệ thuật và ý nghĩa.",
       "howToPlay": "Cắm Vita qua USB (VitaShell → SELECT → USB), chọn ổ rồi bấm CHÉP VÀO VITA. Launcher tự lấy file data.arc gốc từ game trên Vita của bạn, áp bản vá rồi chép vào rePatch. Máy cần có plugin rePatch.\n\nLưu ý: game phải ở bản giải mã (đọc được file gốc). Nếu máy báo không đọc được file gốc thì chép file data.arc gốc (bản giải mã) ra thẻ rồi thử lại.",
       "credits": [
         {
@@ -1236,7 +1236,9 @@
           ]
         },
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcse00790-v1.0-psv-pcse00790.zip"
-      }
+      },
+      "points": 50,
+      "changelog": []
     }
   ],
   "settings": {
@@ -1262,5 +1264,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-26T05:49:12.154Z"
+  "publishedAt": "2026-12-26T05:50:02.799Z"
 }
