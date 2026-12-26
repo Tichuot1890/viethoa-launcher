@@ -1189,6 +1189,37 @@
       },
       "points": 50,
       "changelog": []
+    },
+    {
+      "id": "psv-pcse00790",
+      "name": "Bastion",
+      "subtitle": "PSVita",
+      "platform": "PSV",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcse00790.png?v=1834865",
+      "version": "1.0",
+      "progress": 100,
+      "status": "Hoàn thành",
+      "engine": "PS Vita rePatch",
+      "updated": "26/12/2026",
+      "added": "2026-12-26",
+      "gameVersion": "PCSE00790 (US)",
+      "description": "Bản Việt hóa PS Vita (rePatch). Title ID: PCSE00790.",
+      "howToPlay": "Cắm Vita qua USB (VitaShell → SELECT → USB), chọn ổ rồi bấm CHÉP VÀO VITA. Máy cần có plugin rePatch.",
+      "credits": [
+        {
+          "role": "Dịch & kỹ thuật",
+          "names": "chuotiron Việt Hóa"
+        }
+      ],
+      "shots": [],
+      "requirements": "Yêu cầu:  US (PCSE00790) + plugin rePatch reDux0. Ngôn ngữ máy: English.",
+      "vita": {
+        "titleId": "PCSE00790"
+      },
+      "patch": {
+        "type": "vita",
+        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcse00790-v1.0-psv-pcse00790.zip"
+      }
     }
   ],
   "settings": {
@@ -1214,5 +1245,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-25T04:36:47.657Z"
+  "publishedAt": "2026-12-26T05:30:42.870Z"
 }
