@@ -1243,9 +1243,9 @@
     {
       "id": "psv-pcsb00449",
       "name": "OlliOlli",
-      "subtitle": "PSVita",
+      "subtitle": "Thể thao, trượt ván",
       "platform": "PSV",
-      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcsb00449.png?v=1525233",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcsb00449.png?v=1715710",
       "version": "1.0",
       "progress": 100,
       "status": "Hoàn thành",
@@ -1253,8 +1253,8 @@
       "updated": "26/12/2026",
       "added": "2026-12-26",
       "gameVersion": "PCSB00449 (EU)",
-      "description": "Bản Việt hóa PS Vita (rePatch). Title ID: PCSB00449.",
-      "howToPlay": "Cắm Vita qua USB (VitaShell → SELECT → USB), chọn ổ rồi bấm CHÉP VÀO VITA. Máy cần có plugin rePatch.",
+      "description": "OlliOlli – Làm chủ nghệ thuật trượt ván đường phố\nThể loại: Thể thao (Sports), trượt ván (Skateboarding), Arcade, hành động 2D.\n\nOlliOlli là tựa game trượt ván độc đáo do Roll7 phát triển, mang đến trải nghiệm thể thao đường phố với đồ họa Pixel Art cổ điển và âm nhạc đầy cá tính. Trò chơi nổi bật với lối chơi tốc độ cao, hệ thống kỹ thuật đa dạng và những màn chơi được thiết kế đầy thử thách.\n\nĐơn giản để làm quen nhưng khó để thành thạo, OlliOlli là sự kết hợp hấp dẫn giữa khả năng phản xạ, sự chính xác và sáng tạo.",
+      "howToPlay": "Người chơi điều khiển nhân vật trượt ván qua các màn chơi 2D, thực hiện những kỹ thuật biểu diễn, kết hợp chuỗi combo và căn thời điểm tiếp đất để ghi điểm. Game sở hữu 50 màn chơi, hơn 120 kỹ thuật trượt ván cùng nhiều chế độ thử thách giúp người chơi chinh phục những kỷ lục mới.\n\nMột chiếc ván trượt, hàng trăm kỹ thuật và vô vàn thử thách – hãy tạo nên phong cách đường phố của riêng mình!",
       "credits": [
         {
           "role": "Dịch & kỹ thuật",
@@ -1269,7 +1269,9 @@
       "patch": {
         "type": "vita",
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcsb00449-v1.0-psv-pcsb00449.zip"
-      }
+      },
+      "points": 50,
+      "changelog": []
     },
     {
       "id": "psv-pcse00479",
@@ -1357,5 +1359,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-26T06:04:58.506Z"
+  "publishedAt": "2026-12-26T06:05:51.677Z"
 }
