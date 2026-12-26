@@ -1245,7 +1245,7 @@
       "name": "OlliOlli",
       "subtitle": "Thể thao, trượt ván",
       "platform": "PSV",
-      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcsb00449.png?v=1715710",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcsb00449.png?v=1525233",
       "version": "1.0",
       "progress": 100,
       "status": "Hoàn thành",
@@ -1435,5 +1435,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-26T13:13:36.659Z"
+  "publishedAt": "2026-12-26T13:50:18.862Z"
 }
