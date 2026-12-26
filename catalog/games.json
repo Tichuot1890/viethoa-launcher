@@ -1309,7 +1309,7 @@
     {
       "id": "psv-pcse01056",
       "name": "Papers, Please",
-      "subtitle": "PSVita",
+      "subtitle": "Mô phỏng, giải đố",
       "platform": "PSV",
       "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcse01056.png?v=1715710",
       "version": "1.0",
@@ -1319,8 +1319,8 @@
       "updated": "26/12/2026",
       "added": "2026-12-26",
       "gameVersion": "PCSE01056 (US)",
-      "description": "Bản Việt hóa PS Vita (rePatch). Title ID: PCSE01056.",
-      "howToPlay": "Cắm Vita qua USB (VitaShell → SELECT → USB), chọn ổ rồi bấm CHÉP VÀO VITA. Máy cần có plugin rePatch.",
+      "description": "Papers, Please – Ranh giới giữa luật pháp và lương tâm\nThể loại: Mô phỏng (Simulation), giải đố (Puzzle), quản lý thời gian, lựa chọn đạo đức, chính trị giả tưởng.\n\nPapers, Please là tựa game mô phỏng độc đáo do Lucas Pope phát triển, lấy bối cảnh năm 1982 tại quốc gia giả tưởng Arstotzka. Người chơi đảm nhận vai trò nhân viên kiểm soát nhập cảnh, nơi mỗi quyết định đều có thể ảnh hưởng đến số phận của người khác và chính gia đình mình.\n\nVới đồ họa Pixel Art cổ điển, bầu không khí u ám và cốt truyện giàu chiều sâu, trò chơi đặt ra những câu hỏi đầy ý nghĩa về quyền lực, trách nhiệm và lòng nhân đạo.",
+      "howToPlay": "Người chơi kiểm tra hộ chiếu, đối chiếu giấy tờ, phát hiện thông tin sai lệch và quyết định cho phép hoặc từ chối nhập cảnh. Các quy định ngày càng phức tạp, đòi hỏi sự tập trung, khả năng quan sát và quản lý thời gian hiệu quả. Game sở hữu 20 kết thúc khác nhau, tùy thuộc vào những lựa chọn của người chơi.\n\nMột con dấu, một quyết định, một số phận – giữa luật pháp và lương tâm, bạn sẽ lựa chọn điều gì?",
       "credits": [
         {
           "role": "Dịch & kỹ thuật",
@@ -1335,7 +1335,9 @@
       "patch": {
         "type": "vita",
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcse01056-v1.0-psv-pcse01056.zip"
-      }
+      },
+      "points": 50,
+      "changelog": []
     }
   ],
   "settings": {
@@ -1361,5 +1363,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-26T06:06:55.555Z"
+  "publishedAt": "2026-12-26T06:07:56.654Z"
 }
