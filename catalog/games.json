@@ -1410,6 +1410,42 @@
       },
       "points": 50,
       "changelog": []
+    },
+    {
+      "id": "psv-god-eater-2-rage-burst",
+      "name": "God Eater 2: Rage Burst",
+      "subtitle": "Nhập vai hành động, săn quái vật",
+      "platform": "PSV",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-god-eater-2-rage-burst.png?v=1792308",
+      "version": "1.0",
+      "progress": 100,
+      "status": "Hoàn thành",
+      "engine": "PS Vita rePatch",
+      "updated": "26/12/2026",
+      "added": "2026-12-26",
+      "gameVersion": "PCSB00875 (EU)",
+      "description": "God Eater 2: Rage Burst – Hy vọng cuối cùng của nhân loại\nThể loại: Nhập vai hành động (ARPG), săn quái vật (Monster Hunting), Hack and Slash, khoa học viễn tưởng, hậu tận thế.\n\nGod Eater 2: Rage Burst là phiên bản mở rộng của God Eater 2, được phát triển bởi Shift và phát hành bởi Bandai Namco Entertainment. Trò chơi lấy bối cảnh một thế giới hậu tận thế, nơi nhân loại đang đứng trước nguy cơ tuyệt chủng bởi những sinh vật bí ẩn mang tên Aragami.\n\nNgười chơi gia nhập biệt đội đặc nhiệm Blood, khám phá nguồn gốc của thảm họa và những bí mật đằng sau hiện tượng Mưa Đỏ. Với đồ họa phong cách Anime, cốt truyện giàu cảm xúc và âm nhạc ấn tượng, game mang đến trải nghiệm nhập vai đầy cuốn hút trên PS Vita.",
+      "howToPlay": "Người chơi tùy chỉnh nhân vật, thực hiện nhiệm vụ săn Aragami, thu thập nguyên liệu và nâng cấp trang bị God Arc. Hệ thống Blood Arts và Blood Rage mang đến nhiều hướng phát triển kỹ năng độc đáo. Trò chơi còn hỗ trợ phối hợp tối đa 4 người, cùng hàng trăm nhiệm vụ và nhiều thử thách đa dạng.\n\nKhi thế giới đứng bên bờ vực diệt vong, tình đồng đội và niềm hy vọng chính là sức mạnh cuối cùng của nhân loại!",
+      "credits": [
+        {
+          "role": "Dịch & kỹ thuật",
+          "names": "chuotiron Việt Hóa"
+        }
+      ],
+      "shots": [],
+      "requirements": "",
+      "vita": {
+        "titleId": "PCSB00875"
+      },
+      "patch": {
+        "type": "vita",
+        "build": {
+          "kind": "mixed"
+        },
+        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-god-eater-2-rage-burst-v1.0-psv-god-eater-2-rage-burst.zip"
+      },
+      "points": 50,
+      "changelog": []
     }
   ],
   "settings": {
@@ -1435,5 +1471,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-26T14:02:14.779Z"
+  "publishedAt": "2026-12-26T14:22:47.778Z"
 }
