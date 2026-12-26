@@ -1239,6 +1239,37 @@
       },
       "points": 50,
       "changelog": []
+    },
+    {
+      "id": "psv-pcsb00449",
+      "name": "OlliOlli",
+      "subtitle": "PSVita",
+      "platform": "PSV",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcsb00449.png?v=1525233",
+      "version": "1.0",
+      "progress": 100,
+      "status": "Hoàn thành",
+      "engine": "PS Vita rePatch",
+      "updated": "26/12/2026",
+      "added": "2026-12-26",
+      "gameVersion": "PCSB00449 (EU)",
+      "description": "Bản Việt hóa PS Vita (rePatch). Title ID: PCSB00449.",
+      "howToPlay": "Cắm Vita qua USB (VitaShell → SELECT → USB), chọn ổ rồi bấm CHÉP VÀO VITA. Máy cần có plugin rePatch.",
+      "credits": [
+        {
+          "role": "Dịch & kỹ thuật",
+          "names": "chuotiron Việt Hóa"
+        }
+      ],
+      "shots": [],
+      "requirements": "Yêu cầu:  JP (PCSB00449) + plugin rePatch reDux0. Ngôn ngữ máy: English.",
+      "vita": {
+        "titleId": "PCSB00449"
+      },
+      "patch": {
+        "type": "vita",
+        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcsb00449-v1.0-psv-pcsb00449.zip"
+      }
     }
   ],
   "settings": {
@@ -1264,5 +1295,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-26T05:50:02.799Z"
+  "publishedAt": "2026-12-26T06:02:32.641Z"
 }
