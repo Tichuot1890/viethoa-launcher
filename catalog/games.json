@@ -1195,7 +1195,7 @@
       "name": "Bastion",
       "subtitle": "Nhập vai hành động, phiêu lưu, Hack and Slash",
       "platform": "PSV",
-      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcse00790.png?v=1715710",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcse00790.png?v=1834865",
       "version": "1.0",
       "progress": 100,
       "status": "Hoàn thành",
@@ -1363,5 +1363,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-26T06:09:19.516Z"
+  "publishedAt": "2026-12-26T06:20:29.158Z"
 }
