@@ -1336,7 +1336,7 @@
         "type": "vita",
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcse01056-v1.0-psv-pcse01056.zip"
       },
-      "points": 50,
+      "points": 10,
       "changelog": []
     }
   ],
@@ -1363,5 +1363,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-26T06:07:56.654Z"
+  "publishedAt": "2026-12-26T06:08:29.224Z"
 }
