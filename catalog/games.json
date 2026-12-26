@@ -1189,39 +1189,6 @@
       },
       "points": 50,
       "changelog": []
-    },
-    {
-      "id": "psv-pcse00790",
-      "name": "Bastion",
-      "subtitle": "Nhập vai hành động, phiêu lưu, Hack and Slash",
-      "platform": "PSV",
-      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcse00790.png?v=1834865",
-      "version": "1.0",
-      "progress": 100,
-      "status": "Hoàn thành",
-      "engine": "PS Vita rePatch",
-      "updated": "26/12/2026",
-      "added": "2026-12-26",
-      "gameVersion": "PCSE00790 (US)",
-      "description": "Bastion – Hành trình tái sinh thế giới đổ nát\nThể loại: Nhập vai hành động (ARPG), phiêu lưu, Hack and Slash, giả tưởng (Fantasy).\n\nBastion là tựa game nhập vai hành động nổi tiếng do Supergiant Games phát triển. Người chơi hóa thân thành The Kid, một chàng trai sống sót sau thảm họa bí ẩn mang tên Calamity, bắt đầu hành trình khám phá và khôi phục thế giới đã sụp đổ.\n\nVới đồ họa vẽ tay tuyệt đẹp, âm nhạc giàu cảm xúc và hệ thống lời dẫn chuyện thay đổi theo hành động của nhân vật, Bastion mang đến một chuyến phiêu lưu đầy nghệ thuật và ý nghĩa.",
-      "howToPlay": "Người chơi khám phá những vùng đất kỳ bí, vượt qua thử thách, thu thập tài nguyên và nâng cấp trang bị để phát triển nhân vật. Bên cạnh đó, việc thu thập các lõi năng lượng giúp tái xây dựng Bastion, mở khóa công trình, kỹ năng và những khả năng mới. Trò chơi còn sở hữu nhiều lựa chọn ảnh hưởng đến kết thúc của câu chuyện.\n\nMột thế giới tan vỡ, một hy vọng còn sót lại – hãy viết nên câu chuyện của riêng mình giữa những tàn tích của quá khứ!",
-      "credits": [
-        {
-          "role": "Dịch & kỹ thuật",
-          "names": "chuotiron Việt Hóa"
-        }
-      ],
-      "shots": [],
-      "requirements": "Yêu cầu:  US (PCSE00790) + plugin rePatch reDux0. Ngôn ngữ máy: English.",
-      "vita": {
-        "titleId": "PCSE00790"
-      },
-      "patch": {
-        "type": "vita",
-        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcse00790-v1.0-psv-pcse00790.zip"
-      },
-      "points": 50,
-      "changelog": []
     }
   ],
   "settings": {
@@ -1247,5 +1214,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-26T05:32:33.671Z"
+  "publishedAt": "2026-12-26T05:33:54.708Z"
 }
