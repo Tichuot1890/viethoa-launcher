@@ -1303,7 +1303,7 @@
         "type": "vita",
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcse00479-v1.0-psv-pcse00479.zip"
       },
-      "points": 50,
+      "points": 15,
       "changelog": []
     },
     {
@@ -1363,5 +1363,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-26T06:08:46.486Z"
+  "publishedAt": "2026-12-26T06:08:59.270Z"
 }
