@@ -1275,10 +1275,10 @@
     },
     {
       "id": "psv-pcse00479",
-      "name": "OlliOlli 2",
-      "subtitle": "PSVita",
+      "name": "OlliOlli2: Welcome to Olliwood",
+      "subtitle": "Thể thao, trượt ván",
       "platform": "PSV",
-      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcse00479.png?v=947600",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-pcse00479.png?v=1715710",
       "version": "1.0",
       "progress": 100,
       "status": "Hoàn thành",
@@ -1286,8 +1286,8 @@
       "updated": "26/12/2026",
       "added": "2026-12-26",
       "gameVersion": "PCSE00479 (US)",
-      "description": "Bản Việt hóa PS Vita (rePatch). Title ID: PCSE00479.",
-      "howToPlay": "Cắm Vita qua USB (VitaShell → SELECT → USB), chọn ổ rồi bấm CHÉP VÀO VITA. Máy cần có plugin rePatch.",
+      "description": "OlliOlli2: Welcome to Olliwood – Bứt phá giới hạn trượt ván\nThể loại: Thể thao (Sports), trượt ván (Skateboarding), Arcade, hành động 2D.\n\nOlliOlli2: Welcome to Olliwood là phần tiếp theo của tựa game trượt ván nổi tiếng do Roll7 phát triển. Lấy cảm hứng từ những phim trường Hollywood, trò chơi mang đến các màn chơi đầy màu sắc, đồ họa hoạt hình mượt mà và âm nhạc sôi động.\n\nKế thừa những ưu điểm của phần đầu, OlliOlli2 bổ sung nhiều kỹ thuật mới, cải tiến hệ thống combo và nâng cao chiều sâu của lối chơi.",
+      "howToPlay": "Người chơi điều khiển nhân vật trượt ván qua những địa hình đa dạng, vượt chướng ngại vật và kết hợp các động tác biểu diễn trong game để ghi điểm. Trò chơi sở hữu 5 thế giới, 50 màn chơi, 250 thử thách cùng hệ thống kỹ thuật phong phú, đòi hỏi khả năng phản xạ và căn chỉnh thời điểm chính xác.\n\nTốc độ, kỹ thuật và sự sáng tạo – hãy chinh phục những kỷ lục mới và trở thành ngôi sao trượt ván của Olliwood!",
       "credits": [
         {
           "role": "Dịch & kỹ thuật",
@@ -1302,7 +1302,9 @@
       "patch": {
         "type": "vita",
         "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-pcse00479-v1.0-psv-pcse00479.zip"
-      }
+      },
+      "points": 50,
+      "changelog": []
     },
     {
       "id": "psv-pcse01056",
@@ -1359,5 +1361,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-26T06:05:51.677Z"
+  "publishedAt": "2026-12-26T06:06:55.555Z"
 }
