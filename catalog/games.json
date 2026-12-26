@@ -1338,6 +1338,42 @@
       },
       "points": 10,
       "changelog": []
+    },
+    {
+      "id": "psv-real-boxing",
+      "name": "Real Boxing",
+      "subtitle": "Đối Kháng, thể thao",
+      "platform": "PSV",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-real-boxing.png?v=1381405",
+      "version": "1.0",
+      "progress": 100,
+      "status": "Hoàn thành",
+      "engine": "PS Vita rePatch",
+      "updated": "26/12/2026",
+      "added": "2026-12-26",
+      "gameVersion": "PCSB00365 (EU)",
+      "description": "Real Boxing – Chinh phục đỉnh cao võ đài\nThể loại: Thể thao (Sports), quyền anh (Boxing), đối kháng (Fighting), mô phỏng (Simulation).\n\nReal Boxing là tựa game mô phỏng quyền anh do Vivid Games phát triển, mang đến trải nghiệm thi đấu chuyên nghiệp trên PS Vita. Người chơi bắt đầu sự nghiệp từ một võ sĩ vô danh, từng bước phát triển kỹ năng và chinh phục danh hiệu vô địch.\n\nVới đồ họa 3D chân thực sử dụng Unreal Engine 3, chuyển động nhân vật sống động và bầu không khí võ đài sôi động, trò chơi tái hiện đầy ấn tượng thế giới quyền anh chuyên nghiệp.",
+      "howToPlay": "Người chơi tạo và tùy chỉnh võ sĩ, tham gia các bài tập trong game để nâng cao chỉ số nhân vật, thi đấu qua nhiều giải đấu với độ khó tăng dần. Hệ thống điều khiển trực quan, cơ chế quản lý thể lực và chế độ sự nghiệp mang đến trải nghiệm đối kháng hấp dẫn, đòi hỏi khả năng phản xạ và sự chính xác.\n\nTừ một võ sĩ vô danh đến nhà vô địch – mỗi trận đấu là một bước tiến trên hành trình chinh phục vinh quang!",
+      "credits": [
+        {
+          "role": "Dịch & kỹ thuật",
+          "names": "chuotiron Việt Hóa"
+        }
+      ],
+      "shots": [],
+      "requirements": "",
+      "vita": {
+        "titleId": "PCSB00365"
+      },
+      "patch": {
+        "type": "vita",
+        "build": {
+          "kind": "mixed"
+        },
+        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-real-boxing-v1.0-psv-real-boxing.zip"
+      },
+      "points": 50,
+      "changelog": []
     }
   ],
   "settings": {
@@ -1363,5 +1399,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-26T06:20:29.158Z"
+  "publishedAt": "2026-12-26T08:10:29.698Z"
 }
