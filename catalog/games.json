@@ -1374,6 +1374,42 @@
       },
       "points": 50,
       "changelog": []
+    },
+    {
+      "id": "psv-supremacy-mma",
+      "name": "Supremacy MMA",
+      "subtitle": "Đối Kháng",
+      "platform": "PSV",
+      "cover": "https://raw.githubusercontent.com/Tichuot1890/viethoa-launcher/main/catalog/covers/psv-supremacy-mma.svg?v=1287",
+      "version": "1.0",
+      "progress": 100,
+      "status": "Hoàn thành",
+      "engine": "PS Vita rePatch",
+      "updated": "26/12/2026",
+      "added": "2026-12-26",
+      "gameVersion": "PCSE00012 (US)",
+      "description": "Supremacy MMA: Unrestricted – Thử thách võ đài đỉnh cao\nThể loại: Thể thao (Sports), đối kháng (Fighting), võ thuật tổng hợp (MMA), Arcade.\n\nSupremacy MMA: Unrestricted là tựa game đối kháng do Kung Fu Factory phát triển và 505 Games phát hành trên PS Vita. Trò chơi khai thác thế giới võ thuật tổng hợp với những võ sĩ sở hữu phong cách thi đấu và câu chuyện riêng biệt.\n\nVới đồ họa 3D, bầu không khí gai góc và lối chơi đối kháng tốc độ cao, game mang đến trải nghiệm khác biệt so với những tựa game thể thao truyền thống.",
+      "howToPlay": "Người chơi lựa chọn võ sĩ, khám phá các phong cách võ thuật khác nhau và tham gia những trận đấu đối kháng trong game. Hệ thống điều khiển đa dạng, các chế độ thi đấu và độ khó tăng dần đòi hỏi khả năng phản xạ, sự chính xác và làm chủ kỹ năng nhân vật.\n\nMỗi võ sĩ một câu chuyện, mỗi trận đấu một thử thách – liệu bạn có thể chinh phục đỉnh cao võ đài?",
+      "credits": [
+        {
+          "role": "Dịch & kỹ thuật",
+          "names": "chuotiron Việt Hóa"
+        }
+      ],
+      "shots": [],
+      "requirements": "",
+      "vita": {
+        "titleId": "PCSE00012"
+      },
+      "patch": {
+        "type": "vita",
+        "build": {
+          "kind": "mixed"
+        },
+        "url": "https://github.com/Tichuot1890/viethoa-launcher/releases/download/patches/psv-supremacy-mma-v1.0-psv-supremacy-mma.zip"
+      },
+      "points": 50,
+      "changelog": []
     }
   ],
   "settings": {
@@ -1399,5 +1435,5 @@
       "keyMode": "auto"
     }
   },
-  "publishedAt": "2026-12-26T08:10:29.698Z"
+  "publishedAt": "2026-12-26T13:12:47.624Z"
 }
